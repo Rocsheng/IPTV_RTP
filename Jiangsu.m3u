@@ -1,251 +1,992 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="央视频道",CCTV-1
-http://vpn.a5521.top:9889/rtp/239.49.8.19:9614
+http://gcc125.myds.me:6888/rtp/239.49.8.19:9614
 #EXTINF:-1 group-title="央视频道",CCTV-2
-http://vpn.a5521.top:9889/rtp/239.49.8.50:9802
+http://gcc125.myds.me:6888/rtp/239.49.8.50:9802
 #EXTINF:-1 group-title="央视频道",CCTV-3
-http://vpn.a5521.top:9889/rtp/239.49.8.74:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.74:8000
 #EXTINF:-1 group-title="央视频道",CCTV-4
-http://vpn.a5521.top:9889/rtp/239.49.8.51:9806
+http://gcc125.myds.me:6888/rtp/239.49.8.51:9806
 #EXTINF:-1 group-title="央视频道",CCTV-5
-http://vpn.a5521.top:9889/rtp/239.49.8.75:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.75:8000
 #EXTINF:-1 group-title="央视频道",CCTV-5+
-http://vpn.a5521.top:9889/rtp/239.49.8.18:9610
+http://gcc125.myds.me:6888/rtp/239.49.8.18:9610
 #EXTINF:-1 group-title="央视频道",CCTV-6
-http://vpn.a5521.top:9889/rtp/239.49.8.76:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.76:8000
 #EXTINF:-1 group-title="央视频道",CCTV-7
-http://vpn.a5521.top:9889/rtp/239.49.0.126:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.126:8000
 #EXTINF:-1 group-title="央视频道",CCTV-8
-http://vpn.a5521.top:9889/rtp/239.49.8.77:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.77:8000
 #EXTINF:-1 group-title="央视频道",CCTV-9
-http://vpn.a5521.top:9889/rtp/239.49.8.53:9814
+http://gcc125.myds.me:6888/rtp/239.49.8.53:9814
 #EXTINF:-1 group-title="央视频道",CCTV-10
-http://vpn.a5521.top:9889/rtp/239.49.8.54:9818
+http://gcc125.myds.me:6888/rtp/239.49.8.54:9818
 #EXTINF:-1 group-title="央视频道",CCTV-11
-http://vpn.a5521.top:9889/rtp/239.49.0.127:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.127:8000
 #EXTINF:-1 group-title="央视频道",CCTV-12
-http://vpn.a5521.top:9889/rtp/239.49.8.55:9822
+http://gcc125.myds.me:6888/rtp/239.49.8.55:9822
 #EXTINF:-1 group-title="央视频道",CCTV-13
-http://vpn.a5521.top:9889/rtp/239.49.8.109:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.109:8000
 #EXTINF:-1 group-title="央视频道",CCTV-14
-http://vpn.a5521.top:9889/rtp/239.49.8.56:9826
+http://gcc125.myds.me:6888/rtp/239.49.8.56:9826
 #EXTINF:-1 group-title="央视频道",CCTV-15
-http://vpn.a5521.top:9889/rtp/239.49.0.128:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.128:8000
 #EXTINF:-1 group-title="央视频道",CCTV-16
-http://vpn.a5521.top:9889/rtp/239.49.0.109:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.109:8000
 #EXTINF:-1 group-title="央视频道",CCTV-17
-http://vpn.a5521.top:9889/rtp/239.49.8.52:9810
+http://gcc125.myds.me:6888/rtp/239.49.8.52:9810
 #EXTINF:-1 group-title="央视频道",CCTV-4K
-http://vpn.a5521.top:9889/rtp/239.49.0.82:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.82:8000
 #EXTINF:-1 group-title="央视频道",CGTN俄语
-http://vpn.a5521.top:9889/rtp/239.49.0.111:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.111:8000
 #EXTINF:-1 group-title="央视频道",CGTN法语
-http://vpn.a5521.top:9889/rtp/239.49.1.31:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.31:8000
 #EXTINF:-1 group-title="央视频道",中国天气
-http://vpn.a5521.top:9889/rtp/239.49.0.94:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.94:8000
 #EXTINF:-1 group-title="卫视频道",江苏卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.62:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.62:8000
 #EXTINF:-1 group-title="卫视频道",北京卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.0.253:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.253:8000
 #EXTINF:-1 group-title="卫视频道",东方卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.69:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.69:8000
 #EXTINF:-1 group-title="卫视频道",浙江卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.63:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.63:8000
 #EXTINF:-1 group-title="卫视频道",山东卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.71:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.71:8000
 #EXTINF:-1 group-title="卫视频道",广东卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.26:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.26:8000
 #EXTINF:-1 group-title="卫视频道",深圳卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.28:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.28:8000
 #EXTINF:-1 group-title="卫视频道",四川卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.65:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.65:8000
 #EXTINF:-1 group-title="卫视频道",湖南卫视 4K
-http://vpn.a5521.top:9889/rtp/239.49.1.67:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.67:8000
 #EXTINF:-1 group-title="卫视频道",天津卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.35:8620
+http://gcc125.myds.me:6888/rtp/239.49.8.35:8620
 #EXTINF:-1 group-title="卫视频道",河北卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.114:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.114:8000
 #EXTINF:-1 group-title="卫视频道",河南卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.29:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.29:8000
 #EXTINF:-1 group-title="卫视频道",安徽卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.80:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.80:8000
 #EXTINF:-1 group-title="卫视频道",湖北卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.8:9632
+http://gcc125.myds.me:6888/rtp/239.49.8.8:9632
 #EXTINF:-1 group-title="卫视频道",广西卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.10:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.10:8000
 #EXTINF:-1 group-title="卫视频道",江西卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.111:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.111:8000
 #EXTINF:-1 group-title="卫视频道",云南卫视
-http://vpn.a5521.top:9889/rtp/239.49.0.177:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.177:8000
 #EXTINF:-1 group-title="卫视频道",贵州卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.49:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.49:8000
 #EXTINF:-1 group-title="卫视频道",重庆卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.57:9830
+http://gcc125.myds.me:6888/rtp/239.49.8.57:9830
 #EXTINF:-1 group-title="卫视频道",东南卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.112:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.112:8000
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.48:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.48:8000
 #EXTINF:-1 group-title="卫视频道",吉林卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.113:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.113:8000
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.14:9426
+http://gcc125.myds.me:6888/rtp/239.49.8.14:9426
 #EXTINF:-1 group-title="卫视频道",海南卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.83:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.83:8000
 #EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://vpn.a5521.top:9889/rtp/239.49.1.60:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.60:8000
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://vpn.a5521.top:9889/rtp/239.49.0.172:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.172:8000
 #EXTINF:-1 group-title="卫视频道",新疆卫视
-http://vpn.a5521.top:9889/rtp/239.49.1.57:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.57:8000
 #EXTINF:-1 group-title="卫视频道",兵团卫视
-http://vpn.a5521.top:9889/rtp/239.49.1.58:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.58:8000
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://vpn.a5521.top:9889/rtp/239.49.1.75:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.75:8000
 #EXTINF:-1 group-title="卫视频道",陕西卫视
-http://vpn.a5521.top:9889/rtp/239.49.1.74:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.74:8000
 #EXTINF:-1 group-title="卫视频道",西藏卫视
-http://vpn.a5521.top:9889/rtp/239.49.1.56:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.56:8000
 #EXTINF:-1 group-title="卫视频道",山西卫视
-http://vpn.a5521.top:9889/rtp/239.49.0.67:8528
+http://gcc125.myds.me:6888/rtp/239.49.0.67:8528
 #EXTINF:-1 group-title="卫视频道",青海卫视
-http://vpn.a5521.top:9889/rtp/239.49.0.69:8544
+http://gcc125.myds.me:6888/rtp/239.49.0.69:8544
 #EXTINF:-1 group-title="卫视频道",三沙卫视
-http://vpn.a5521.top:9889/rtp/239.49.0.167:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.167:8000
 #EXTINF:-1 group-title="江苏频道",江苏卫视
-http://vpn.a5521.top:9889/rtp/239.49.8.16:9602
+http://gcc125.myds.me:6888/rtp/239.49.8.16:9602
 #EXTINF:-1 group-title="江苏频道",江苏城市
-http://vpn.a5521.top:9889/rtp/239.49.8.107:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.107:8000
 #EXTINF:-1 group-title="江苏频道",江苏综艺
-http://vpn.a5521.top:9889/rtp/239.49.8.108:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.108:8000
 #EXTINF:-1 group-title="江苏频道",江苏体育休闲
-http://vpn.a5521.top:9889/rtp/239.49.8.117:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.117:8000
 #EXTINF:-1 group-title="江苏频道",江苏影视
-http://vpn.a5521.top:9889/rtp/239.49.8.118:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.118:8000
 #EXTINF:-1 group-title="江苏频道",江苏优漫卡通
-http://vpn.a5521.top:9889/rtp/239.49.8.119:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.119:8000
 #EXTINF:-1 group-title="江苏频道",江苏新闻
-http://vpn.a5521.top:9889/rtp/239.49.8.120:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.120:8000
 #EXTINF:-1 group-title="江苏频道",江苏教育
-http://vpn.a5521.top:9889/rtp/239.49.8.122:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.122:8000
 #EXTINF:-1 group-title="江苏频道",江苏国际
-http://vpn.a5521.top:9889/rtp/239.49.1.81:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.81:8000
 #EXTINF:-1 group-title="江苏频道",南京新闻综合
-http://vpn.a5521.top:9889/rtp/239.49.0.25:8192
+http://gcc125.myds.me:6888/rtp/239.49.0.25:8192
 #EXTINF:-1 group-title="江苏频道",南京十八
-http://vpn.a5521.top:9889/rtp/239.49.0.26:8200
+http://gcc125.myds.me:6888/rtp/239.49.0.26:8200
 #EXTINF:-1 group-title="江苏频道",南京影视
-http://vpn.a5521.top:9889/rtp/239.49.0.24:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.24:8000
 #EXTINF:-1 group-title="江苏频道",南京文旅记录
-http://vpn.a5521.top:9889/rtp/239.49.0.38:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.38:8000
 #EXTINF:-1 group-title="江苏频道",南京少儿
-http://vpn.a5521.top:9889/rtp/239.49.0.45:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.45:8000
 #EXTINF:-1 group-title="江苏频道",高淳新闻
-http://vpn.a5521.top:9889/rtp/239.49.0.74:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.74:8000
 #EXTINF:-1 group-title="江苏频道",徐州1
-http://vpn.a5521.top:9889/rtp/239.49.0.203:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.203:8000
 #EXTINF:-1 group-title="江苏频道",徐州2
-http://vpn.a5521.top:9889/rtp/239.49.0.199:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.199:8000
 #EXTINF:-1 group-title="江苏频道",徐州3
-http://vpn.a5521.top:9889/rtp/239.49.0.211:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.211:8000
 #EXTINF:-1 group-title="江苏频道",邳州综合
-http://vpn.a5521.top:9889/rtp/239.49.0.182:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.182:8000
 #EXTINF:-1 group-title="江苏频道",睢宁综合
-http://vpn.a5521.top:9889/rtp/239.49.0.239:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.239:8000
 #EXTINF:-1 group-title="江苏频道",新沂1
-http://vpn.a5521.top:9889/rtp/239.49.0.238:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.238:8000
 #EXTINF:-1 group-title="江苏频道",沛县综合
-http://vpn.a5521.top:9889/rtp/239.49.0.214:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.214:8000
 #EXTINF:-1 group-title="江苏频道",苏州5
-http://vpn.a5521.top:9889/rtp/239.49.8.116:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.116:8000
 #EXTINF:-1 group-title="江苏频道",泰州1
-http://vpn.a5521.top:9889/rtp/239.49.0.215:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.215:8000
 #EXTINF:-1 group-title="江苏频道",盐城-1
-http://vpn.a5521.top:9889/rtp/239.49.8.30:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.30:8000
 #EXTINF:-1 group-title="江苏频道",南通1
-http://vpn.a5521.top:9889/rtp/239.49.0.223:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.223:8000
 #EXTINF:-1 group-title="江苏频道",南通2
-http://vpn.a5521.top:9889/rtp/239.49.0.224:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.224:8000
 #EXTINF:-1 group-title="江苏频道",南通3
-http://vpn.a5521.top:9889/rtp/239.49.0.197:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.197:8000
 #EXTINF:-1 group-title="江苏频道",淮安综合
-http://vpn.a5521.top:9889/rtp/239.49.0.204:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.204:8000
 #EXTINF:-1 group-title="江苏频道",淮安公共
-http://vpn.a5521.top:9889/rtp/239.49.0.181:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.181:8000
 #EXTINF:-1 group-title="江苏频道",淮安影视娱乐
-http://vpn.a5521.top:9889/rtp/239.49.0.192:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.192:8000
 #EXTINF:-1 group-title="江苏频道",泗洪综合
-http://vpn.a5521.top:9889/rtp/239.49.0.195:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.195:8000
 #EXTINF:-1 group-title="江苏频道",东海综合
-http://vpn.a5521.top:9889/rtp/239.49.0.121:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.121:8000
 #EXTINF:-1 group-title="江苏频道",赣榆综合
-http://vpn.a5521.top:9889/rtp/239.49.0.241:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.241:8000
 #EXTINF:-1 group-title="江苏频道",常州综合
-http://vpn.a5521.top:9889/rtp/239.49.0.221:9594
+http://gcc125.myds.me:6888/rtp/239.49.0.221:9594
 #EXTINF:-1 group-title="江苏频道",常州都市
-http://vpn.a5521.top:9889/rtp/239.49.0.220:9590
+http://gcc125.myds.me:6888/rtp/239.49.0.220:9590
 #EXTINF:-1 group-title="江苏频道",常州生活
-http://vpn.a5521.top:9889/rtp/239.49.0.219:9586
+http://gcc125.myds.me:6888/rtp/239.49.0.219:9586
 #EXTINF:-1 group-title="江苏频道",常州公共
-http://vpn.a5521.top:9889/rtp/239.49.0.218:9582
+http://gcc125.myds.me:6888/rtp/239.49.0.218:9582
 #EXTINF:-1 group-title="江苏频道",镇江教育民生
-http://vpn.a5521.top:9889/rtp/239.49.1.73:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.73:8000
 #EXTINF:-1 group-title="其他频道",睛彩竞技
-http://vpn.a5521.top:9889/rtp/239.49.8.39:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.39:8000
 #EXTINF:-1 group-title="其他频道",睛彩篮球
-http://vpn.a5521.top:9889/rtp/239.49.8.42:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.42:8000
 #EXTINF:-1 group-title="其他频道",睛彩青少
-http://vpn.a5521.top:9889/rtp/239.49.8.46:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.46:8000
 #EXTINF:-1 group-title="其他频道",睛彩广场舞
-http://vpn.a5521.top:9889/rtp/239.49.8.64:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.64:8000
 #EXTINF:-1 group-title="其他频道",CETV-1
-http://vpn.a5521.top:9889/rtp/239.49.8.115:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.115:8000
 #EXTINF:-1 group-title="其他频道",CETV-4
-http://vpn.a5521.top:9889/rtp/239.49.0.125:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.125:8000
 #EXTINF:-1 group-title="其他频道",欢笑剧场4K
-http://vpn.a5521.top:9889/rtp/239.49.8.106:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.106:8000
 #EXTINF:-1 group-title="其他频道",游戏风云
-http://vpn.a5521.top:9889/rtp/239.49.8.41:8012
+http://gcc125.myds.me:6888/rtp/239.49.8.41:8012
 #EXTINF:-1 group-title="其他频道",卡酷少儿
-http://vpn.a5521.top:9889/rtp/239.49.0.148:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.148:8000
 #EXTINF:-1 group-title="其他频道",金鹰卡通
-http://vpn.a5521.top:9889/rtp/239.49.8.33:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.33:8000
 #EXTINF:-1 group-title="其他频道",金鹰纪实
-http://vpn.a5521.top:9889/rtp/239.49.8.79:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.79:8000
 #EXTINF:-1 group-title="其他频道",快乐垂钓
-http://vpn.a5521.top:9889/rtp/239.49.0.114:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.114:8000
 #EXTINF:-1 group-title="其他频道",茶频道
-http://vpn.a5521.top:9889/rtp/239.49.0.146:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.146:8000
 #EXTINF:-1 group-title="其他频道",山东教育卫视
-http://vpn.a5521.top:9889/rtp/239.49.0.252:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.252:8000
 #EXTINF:-1 group-title="其他频道",梨园频道
-http://vpn.a5521.top:9889/rtp/239.49.8.193:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.193:8000
 #EXTINF:-1 group-title="其他频道",武术世界
-http://vpn.a5521.top:9889/rtp/239.49.0.205:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.205:8000
 #EXTINF:-1 group-title="其他频道",文物宝库
-http://vpn.a5521.top:9889/rtp/239.49.0.209:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.209:8000
 #EXTINF:-1 group-title="其他频道",都市剧场
-http://vpn.a5521.top:9889/rtp/239.49.0.99:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.99:8000
 #EXTINF:-1 group-title="其他频道",动漫秀场
-http://vpn.a5521.top:9889/rtp/239.49.8.43:8028
+http://gcc125.myds.me:6888/rtp/239.49.8.43:8028
 #EXTINF:-1 group-title="其他频道",乐游
-http://vpn.a5521.top:9889/rtp/239.49.8.44:8036
+http://gcc125.myds.me:6888/rtp/239.49.8.44:8036
 #EXTINF:-1 group-title="其他频道",生活时尚
-http://vpn.a5521.top:9889/rtp/239.49.0.97:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.97:8000
 #EXTINF:-1 group-title="其他频道",法治天地
-http://vpn.a5521.top:9889/rtp/239.49.0.96:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.96:8000
 #EXTINF:-1 group-title="其他频道",财富天下
-http://vpn.a5521.top:9889/rtp/239.49.0.166:9322
+http://gcc125.myds.me:6888/rtp/239.49.0.166:9322
 #EXTINF:-1 group-title="其他频道",东方财经
-http://vpn.a5521.top:9889/rtp/239.49.0.95:8000
+http://gcc125.myds.me:6888/rtp/239.49.0.95:8000
 #EXTINF:-1 group-title="其他频道",四海钓鱼
-http://vpn.a5521.top:9889/rtp/239.49.1.80:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.80:8000
 #EXTINF:-1 group-title="其他频道",天元围棋
-http://vpn.a5521.top:9889/rtp/239.49.1.79:8000
+http://gcc125.myds.me:6888/rtp/239.49.1.79:8000
 #EXTINF:-1 group-title="其他频道",好享购物
-http://vpn.a5521.top:9889/rtp/239.49.8.121:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.121:8000
 #EXTINF:-1 group-title="其他频道",聚鲨环球精选
-http://vpn.a5521.top:9889/rtp/239.49.8.123:8000
+http://gcc125.myds.me:6888/rtp/239.49.8.123:8000
+
+#EXTINF:-1 group-title="央视频道",CCTV-1
+http://kd2.gcc125.top:6888/rtp/239.49.8.19:9614
+#EXTINF:-1 group-title="央视频道",CCTV-2
+http://kd2.gcc125.top:6888/rtp/239.49.8.50:9802
+#EXTINF:-1 group-title="央视频道",CCTV-3
+http://kd2.gcc125.top:6888/rtp/239.49.8.74:8000
+#EXTINF:-1 group-title="央视频道",CCTV-4
+http://kd2.gcc125.top:6888/rtp/239.49.8.51:9806
+#EXTINF:-1 group-title="央视频道",CCTV-5
+http://kd2.gcc125.top:6888/rtp/239.49.8.75:8000
+#EXTINF:-1 group-title="央视频道",CCTV-5+
+http://kd2.gcc125.top:6888/rtp/239.49.8.18:9610
+#EXTINF:-1 group-title="央视频道",CCTV-6
+http://kd2.gcc125.top:6888/rtp/239.49.8.76:8000
+#EXTINF:-1 group-title="央视频道",CCTV-7
+http://kd2.gcc125.top:6888/rtp/239.49.0.126:8000
+#EXTINF:-1 group-title="央视频道",CCTV-8
+http://kd2.gcc125.top:6888/rtp/239.49.8.77:8000
+#EXTINF:-1 group-title="央视频道",CCTV-9
+http://kd2.gcc125.top:6888/rtp/239.49.8.53:9814
+#EXTINF:-1 group-title="央视频道",CCTV-10
+http://kd2.gcc125.top:6888/rtp/239.49.8.54:9818
+#EXTINF:-1 group-title="央视频道",CCTV-11
+http://kd2.gcc125.top:6888/rtp/239.49.0.127:8000
+#EXTINF:-1 group-title="央视频道",CCTV-12
+http://kd2.gcc125.top:6888/rtp/239.49.8.55:9822
+#EXTINF:-1 group-title="央视频道",CCTV-13
+http://kd2.gcc125.top:6888/rtp/239.49.8.109:8000
+#EXTINF:-1 group-title="央视频道",CCTV-14
+http://kd2.gcc125.top:6888/rtp/239.49.8.56:9826
+#EXTINF:-1 group-title="央视频道",CCTV-15
+http://kd2.gcc125.top:6888/rtp/239.49.0.128:8000
+#EXTINF:-1 group-title="央视频道",CCTV-16
+http://kd2.gcc125.top:6888/rtp/239.49.0.109:8000
+#EXTINF:-1 group-title="央视频道",CCTV-17
+http://kd2.gcc125.top:6888/rtp/239.49.8.52:9810
+#EXTINF:-1 group-title="央视频道",CCTV-4K
+http://kd2.gcc125.top:6888/rtp/239.49.0.82:8000
+#EXTINF:-1 group-title="央视频道",CGTN俄语
+http://kd2.gcc125.top:6888/rtp/239.49.0.111:8000
+#EXTINF:-1 group-title="央视频道",CGTN法语
+http://kd2.gcc125.top:6888/rtp/239.49.1.31:8000
+#EXTINF:-1 group-title="央视频道",中国天气
+http://kd2.gcc125.top:6888/rtp/239.49.0.94:8000
+#EXTINF:-1 group-title="卫视频道",江苏卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.62:8000
+#EXTINF:-1 group-title="卫视频道",北京卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.0.253:8000
+#EXTINF:-1 group-title="卫视频道",东方卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.69:8000
+#EXTINF:-1 group-title="卫视频道",浙江卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.63:8000
+#EXTINF:-1 group-title="卫视频道",山东卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.71:8000
+#EXTINF:-1 group-title="卫视频道",广东卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.26:8000
+#EXTINF:-1 group-title="卫视频道",深圳卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.28:8000
+#EXTINF:-1 group-title="卫视频道",四川卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.65:8000
+#EXTINF:-1 group-title="卫视频道",湖南卫视 4K
+http://kd2.gcc125.top:6888/rtp/239.49.1.67:8000
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.35:8620
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.114:8000
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.29:8000
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.80:8000
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.8:9632
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.10:8000
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.111:8000
+#EXTINF:-1 group-title="卫视频道",云南卫视
+http://kd2.gcc125.top:6888/rtp/239.49.0.177:8000
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.49:8000
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.57:9830
+#EXTINF:-1 group-title="卫视频道",东南卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.112:8000
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.48:8000
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.113:8000
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.14:9426
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.83:8000
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
+http://kd2.gcc125.top:6888/rtp/239.49.1.60:8000
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://kd2.gcc125.top:6888/rtp/239.49.0.172:8000
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://kd2.gcc125.top:6888/rtp/239.49.1.57:8000
+#EXTINF:-1 group-title="卫视频道",兵团卫视
+http://kd2.gcc125.top:6888/rtp/239.49.1.58:8000
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://kd2.gcc125.top:6888/rtp/239.49.1.75:8000
+#EXTINF:-1 group-title="卫视频道",陕西卫视
+http://kd2.gcc125.top:6888/rtp/239.49.1.74:8000
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://kd2.gcc125.top:6888/rtp/239.49.1.56:8000
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://kd2.gcc125.top:6888/rtp/239.49.0.67:8528
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://kd2.gcc125.top:6888/rtp/239.49.0.69:8544
+#EXTINF:-1 group-title="卫视频道",三沙卫视
+http://kd2.gcc125.top:6888/rtp/239.49.0.167:8000
+#EXTINF:-1 group-title="江苏频道",江苏卫视
+http://kd2.gcc125.top:6888/rtp/239.49.8.16:9602
+#EXTINF:-1 group-title="江苏频道",江苏城市
+http://kd2.gcc125.top:6888/rtp/239.49.8.107:8000
+#EXTINF:-1 group-title="江苏频道",江苏综艺
+http://kd2.gcc125.top:6888/rtp/239.49.8.108:8000
+#EXTINF:-1 group-title="江苏频道",江苏体育休闲
+http://kd2.gcc125.top:6888/rtp/239.49.8.117:8000
+#EXTINF:-1 group-title="江苏频道",江苏影视
+http://kd2.gcc125.top:6888/rtp/239.49.8.118:8000
+#EXTINF:-1 group-title="江苏频道",江苏优漫卡通
+http://kd2.gcc125.top:6888/rtp/239.49.8.119:8000
+#EXTINF:-1 group-title="江苏频道",江苏新闻
+http://kd2.gcc125.top:6888/rtp/239.49.8.120:8000
+#EXTINF:-1 group-title="江苏频道",江苏教育
+http://kd2.gcc125.top:6888/rtp/239.49.8.122:8000
+#EXTINF:-1 group-title="江苏频道",江苏国际
+http://kd2.gcc125.top:6888/rtp/239.49.1.81:8000
+#EXTINF:-1 group-title="江苏频道",南京新闻综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.25:8192
+#EXTINF:-1 group-title="江苏频道",南京十八
+http://kd2.gcc125.top:6888/rtp/239.49.0.26:8200
+#EXTINF:-1 group-title="江苏频道",南京影视
+http://kd2.gcc125.top:6888/rtp/239.49.0.24:8000
+#EXTINF:-1 group-title="江苏频道",南京文旅记录
+http://kd2.gcc125.top:6888/rtp/239.49.0.38:8000
+#EXTINF:-1 group-title="江苏频道",南京少儿
+http://kd2.gcc125.top:6888/rtp/239.49.0.45:8000
+#EXTINF:-1 group-title="江苏频道",高淳新闻
+http://kd2.gcc125.top:6888/rtp/239.49.0.74:8000
+#EXTINF:-1 group-title="江苏频道",徐州1
+http://kd2.gcc125.top:6888/rtp/239.49.0.203:8000
+#EXTINF:-1 group-title="江苏频道",徐州2
+http://kd2.gcc125.top:6888/rtp/239.49.0.199:8000
+#EXTINF:-1 group-title="江苏频道",徐州3
+http://kd2.gcc125.top:6888/rtp/239.49.0.211:8000
+#EXTINF:-1 group-title="江苏频道",邳州综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.182:8000
+#EXTINF:-1 group-title="江苏频道",睢宁综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.239:8000
+#EXTINF:-1 group-title="江苏频道",新沂1
+http://kd2.gcc125.top:6888/rtp/239.49.0.238:8000
+#EXTINF:-1 group-title="江苏频道",沛县综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.214:8000
+#EXTINF:-1 group-title="江苏频道",苏州5
+http://kd2.gcc125.top:6888/rtp/239.49.8.116:8000
+#EXTINF:-1 group-title="江苏频道",泰州1
+http://kd2.gcc125.top:6888/rtp/239.49.0.215:8000
+#EXTINF:-1 group-title="江苏频道",盐城-1
+http://kd2.gcc125.top:6888/rtp/239.49.8.30:8000
+#EXTINF:-1 group-title="江苏频道",南通1
+http://kd2.gcc125.top:6888/rtp/239.49.0.223:8000
+#EXTINF:-1 group-title="江苏频道",南通2
+http://kd2.gcc125.top:6888/rtp/239.49.0.224:8000
+#EXTINF:-1 group-title="江苏频道",南通3
+http://kd2.gcc125.top:6888/rtp/239.49.0.197:8000
+#EXTINF:-1 group-title="江苏频道",淮安综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.204:8000
+#EXTINF:-1 group-title="江苏频道",淮安公共
+http://kd2.gcc125.top:6888/rtp/239.49.0.181:8000
+#EXTINF:-1 group-title="江苏频道",淮安影视娱乐
+http://kd2.gcc125.top:6888/rtp/239.49.0.192:8000
+#EXTINF:-1 group-title="江苏频道",泗洪综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.195:8000
+#EXTINF:-1 group-title="江苏频道",东海综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.121:8000
+#EXTINF:-1 group-title="江苏频道",赣榆综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.241:8000
+#EXTINF:-1 group-title="江苏频道",常州综合
+http://kd2.gcc125.top:6888/rtp/239.49.0.221:9594
+#EXTINF:-1 group-title="江苏频道",常州都市
+http://kd2.gcc125.top:6888/rtp/239.49.0.220:9590
+#EXTINF:-1 group-title="江苏频道",常州生活
+http://kd2.gcc125.top:6888/rtp/239.49.0.219:9586
+#EXTINF:-1 group-title="江苏频道",常州公共
+http://kd2.gcc125.top:6888/rtp/239.49.0.218:9582
+#EXTINF:-1 group-title="江苏频道",镇江教育民生
+http://kd2.gcc125.top:6888/rtp/239.49.1.73:8000
+#EXTINF:-1 group-title="其他频道",睛彩竞技
+http://kd2.gcc125.top:6888/rtp/239.49.8.39:8000
+#EXTINF:-1 group-title="其他频道",睛彩篮球
+http://kd2.gcc125.top:6888/rtp/239.49.8.42:8000
+#EXTINF:-1 group-title="其他频道",睛彩青少
+http://kd2.gcc125.top:6888/rtp/239.49.8.46:8000
+#EXTINF:-1 group-title="其他频道",睛彩广场舞
+http://kd2.gcc125.top:6888/rtp/239.49.8.64:8000
+#EXTINF:-1 group-title="其他频道",CETV-1
+http://kd2.gcc125.top:6888/rtp/239.49.8.115:8000
+#EXTINF:-1 group-title="其他频道",CETV-4
+http://kd2.gcc125.top:6888/rtp/239.49.0.125:8000
+#EXTINF:-1 group-title="其他频道",欢笑剧场4K
+http://kd2.gcc125.top:6888/rtp/239.49.8.106:8000
+#EXTINF:-1 group-title="其他频道",游戏风云
+http://kd2.gcc125.top:6888/rtp/239.49.8.41:8012
+#EXTINF:-1 group-title="其他频道",卡酷少儿
+http://kd2.gcc125.top:6888/rtp/239.49.0.148:8000
+#EXTINF:-1 group-title="其他频道",金鹰卡通
+http://kd2.gcc125.top:6888/rtp/239.49.8.33:8000
+#EXTINF:-1 group-title="其他频道",金鹰纪实
+http://kd2.gcc125.top:6888/rtp/239.49.8.79:8000
+#EXTINF:-1 group-title="其他频道",快乐垂钓
+http://kd2.gcc125.top:6888/rtp/239.49.0.114:8000
+#EXTINF:-1 group-title="其他频道",茶频道
+http://kd2.gcc125.top:6888/rtp/239.49.0.146:8000
+#EXTINF:-1 group-title="其他频道",山东教育卫视
+http://kd2.gcc125.top:6888/rtp/239.49.0.252:8000
+#EXTINF:-1 group-title="其他频道",梨园频道
+http://kd2.gcc125.top:6888/rtp/239.49.8.193:8000
+#EXTINF:-1 group-title="其他频道",武术世界
+http://kd2.gcc125.top:6888/rtp/239.49.0.205:8000
+#EXTINF:-1 group-title="其他频道",文物宝库
+http://kd2.gcc125.top:6888/rtp/239.49.0.209:8000
+#EXTINF:-1 group-title="其他频道",都市剧场
+http://kd2.gcc125.top:6888/rtp/239.49.0.99:8000
+#EXTINF:-1 group-title="其他频道",动漫秀场
+http://kd2.gcc125.top:6888/rtp/239.49.8.43:8028
+#EXTINF:-1 group-title="其他频道",乐游
+http://kd2.gcc125.top:6888/rtp/239.49.8.44:8036
+#EXTINF:-1 group-title="其他频道",生活时尚
+http://kd2.gcc125.top:6888/rtp/239.49.0.97:8000
+#EXTINF:-1 group-title="其他频道",法治天地
+http://kd2.gcc125.top:6888/rtp/239.49.0.96:8000
+#EXTINF:-1 group-title="其他频道",财富天下
+http://kd2.gcc125.top:6888/rtp/239.49.0.166:9322
+#EXTINF:-1 group-title="其他频道",东方财经
+http://kd2.gcc125.top:6888/rtp/239.49.0.95:8000
+#EXTINF:-1 group-title="其他频道",四海钓鱼
+http://kd2.gcc125.top:6888/rtp/239.49.1.80:8000
+#EXTINF:-1 group-title="其他频道",天元围棋
+http://kd2.gcc125.top:6888/rtp/239.49.1.79:8000
+#EXTINF:-1 group-title="其他频道",好享购物
+http://kd2.gcc125.top:6888/rtp/239.49.8.121:8000
+#EXTINF:-1 group-title="其他频道",聚鲨环球精选
+http://kd2.gcc125.top:6888/rtp/239.49.8.123:8000
+
+#EXTINF:-1 group-title="央视频道",CCTV-1
+http://kouki.pro:8888/rtp/239.49.8.19:9614
+#EXTINF:-1 group-title="央视频道",CCTV-2
+http://kouki.pro:8888/rtp/239.49.8.50:9802
+#EXTINF:-1 group-title="央视频道",CCTV-3
+http://kouki.pro:8888/rtp/239.49.8.74:8000
+#EXTINF:-1 group-title="央视频道",CCTV-4
+http://kouki.pro:8888/rtp/239.49.8.51:9806
+#EXTINF:-1 group-title="央视频道",CCTV-5
+http://kouki.pro:8888/rtp/239.49.8.75:8000
+#EXTINF:-1 group-title="央视频道",CCTV-5+
+http://kouki.pro:8888/rtp/239.49.8.18:9610
+#EXTINF:-1 group-title="央视频道",CCTV-6
+http://kouki.pro:8888/rtp/239.49.8.76:8000
+#EXTINF:-1 group-title="央视频道",CCTV-7
+http://kouki.pro:8888/rtp/239.49.0.126:8000
+#EXTINF:-1 group-title="央视频道",CCTV-8
+http://kouki.pro:8888/rtp/239.49.8.77:8000
+#EXTINF:-1 group-title="央视频道",CCTV-9
+http://kouki.pro:8888/rtp/239.49.8.53:9814
+#EXTINF:-1 group-title="央视频道",CCTV-10
+http://kouki.pro:8888/rtp/239.49.8.54:9818
+#EXTINF:-1 group-title="央视频道",CCTV-11
+http://kouki.pro:8888/rtp/239.49.0.127:8000
+#EXTINF:-1 group-title="央视频道",CCTV-12
+http://kouki.pro:8888/rtp/239.49.8.55:9822
+#EXTINF:-1 group-title="央视频道",CCTV-13
+http://kouki.pro:8888/rtp/239.49.8.109:8000
+#EXTINF:-1 group-title="央视频道",CCTV-14
+http://kouki.pro:8888/rtp/239.49.8.56:9826
+#EXTINF:-1 group-title="央视频道",CCTV-15
+http://kouki.pro:8888/rtp/239.49.0.128:8000
+#EXTINF:-1 group-title="央视频道",CCTV-16
+http://kouki.pro:8888/rtp/239.49.0.109:8000
+#EXTINF:-1 group-title="央视频道",CCTV-17
+http://kouki.pro:8888/rtp/239.49.8.52:9810
+#EXTINF:-1 group-title="央视频道",CCTV-4K
+http://kouki.pro:8888/rtp/239.49.0.82:8000
+#EXTINF:-1 group-title="央视频道",CGTN俄语
+http://kouki.pro:8888/rtp/239.49.0.111:8000
+#EXTINF:-1 group-title="央视频道",CGTN法语
+http://kouki.pro:8888/rtp/239.49.1.31:8000
+#EXTINF:-1 group-title="央视频道",中国天气
+http://kouki.pro:8888/rtp/239.49.0.94:8000
+#EXTINF:-1 group-title="卫视频道",江苏卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.62:8000
+#EXTINF:-1 group-title="卫视频道",北京卫视 4K
+http://kouki.pro:8888/rtp/239.49.0.253:8000
+#EXTINF:-1 group-title="卫视频道",东方卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.69:8000
+#EXTINF:-1 group-title="卫视频道",浙江卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.63:8000
+#EXTINF:-1 group-title="卫视频道",山东卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.71:8000
+#EXTINF:-1 group-title="卫视频道",广东卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.26:8000
+#EXTINF:-1 group-title="卫视频道",深圳卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.28:8000
+#EXTINF:-1 group-title="卫视频道",四川卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.65:8000
+#EXTINF:-1 group-title="卫视频道",湖南卫视 4K
+http://kouki.pro:8888/rtp/239.49.1.67:8000
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://kouki.pro:8888/rtp/239.49.8.35:8620
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://kouki.pro:8888/rtp/239.49.8.114:8000
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://kouki.pro:8888/rtp/239.49.8.29:8000
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://kouki.pro:8888/rtp/239.49.8.80:8000
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://kouki.pro:8888/rtp/239.49.8.8:9632
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://kouki.pro:8888/rtp/239.49.8.10:8000
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://kouki.pro:8888/rtp/239.49.8.111:8000
+#EXTINF:-1 group-title="卫视频道",云南卫视
+http://kouki.pro:8888/rtp/239.49.0.177:8000
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://kouki.pro:8888/rtp/239.49.8.49:8000
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://kouki.pro:8888/rtp/239.49.8.57:9830
+#EXTINF:-1 group-title="卫视频道",东南卫视
+http://kouki.pro:8888/rtp/239.49.8.112:8000
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://kouki.pro:8888/rtp/239.49.8.48:8000
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://kouki.pro:8888/rtp/239.49.8.113:8000
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://kouki.pro:8888/rtp/239.49.8.14:9426
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://kouki.pro:8888/rtp/239.49.8.83:8000
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
+http://kouki.pro:8888/rtp/239.49.1.60:8000
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://kouki.pro:8888/rtp/239.49.0.172:8000
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://kouki.pro:8888/rtp/239.49.1.57:8000
+#EXTINF:-1 group-title="卫视频道",兵团卫视
+http://kouki.pro:8888/rtp/239.49.1.58:8000
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://kouki.pro:8888/rtp/239.49.1.75:8000
+#EXTINF:-1 group-title="卫视频道",陕西卫视
+http://kouki.pro:8888/rtp/239.49.1.74:8000
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://kouki.pro:8888/rtp/239.49.1.56:8000
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://kouki.pro:8888/rtp/239.49.0.67:8528
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://kouki.pro:8888/rtp/239.49.0.69:8544
+#EXTINF:-1 group-title="卫视频道",三沙卫视
+http://kouki.pro:8888/rtp/239.49.0.167:8000
+#EXTINF:-1 group-title="江苏频道",江苏卫视
+http://kouki.pro:8888/rtp/239.49.8.16:9602
+#EXTINF:-1 group-title="江苏频道",江苏城市
+http://kouki.pro:8888/rtp/239.49.8.107:8000
+#EXTINF:-1 group-title="江苏频道",江苏综艺
+http://kouki.pro:8888/rtp/239.49.8.108:8000
+#EXTINF:-1 group-title="江苏频道",江苏体育休闲
+http://kouki.pro:8888/rtp/239.49.8.117:8000
+#EXTINF:-1 group-title="江苏频道",江苏影视
+http://kouki.pro:8888/rtp/239.49.8.118:8000
+#EXTINF:-1 group-title="江苏频道",江苏优漫卡通
+http://kouki.pro:8888/rtp/239.49.8.119:8000
+#EXTINF:-1 group-title="江苏频道",江苏新闻
+http://kouki.pro:8888/rtp/239.49.8.120:8000
+#EXTINF:-1 group-title="江苏频道",江苏教育
+http://kouki.pro:8888/rtp/239.49.8.122:8000
+#EXTINF:-1 group-title="江苏频道",江苏国际
+http://kouki.pro:8888/rtp/239.49.1.81:8000
+#EXTINF:-1 group-title="江苏频道",南京新闻综合
+http://kouki.pro:8888/rtp/239.49.0.25:8192
+#EXTINF:-1 group-title="江苏频道",南京十八
+http://kouki.pro:8888/rtp/239.49.0.26:8200
+#EXTINF:-1 group-title="江苏频道",南京影视
+http://kouki.pro:8888/rtp/239.49.0.24:8000
+#EXTINF:-1 group-title="江苏频道",南京文旅记录
+http://kouki.pro:8888/rtp/239.49.0.38:8000
+#EXTINF:-1 group-title="江苏频道",南京少儿
+http://kouki.pro:8888/rtp/239.49.0.45:8000
+#EXTINF:-1 group-title="江苏频道",高淳新闻
+http://kouki.pro:8888/rtp/239.49.0.74:8000
+#EXTINF:-1 group-title="江苏频道",徐州1
+http://kouki.pro:8888/rtp/239.49.0.203:8000
+#EXTINF:-1 group-title="江苏频道",徐州2
+http://kouki.pro:8888/rtp/239.49.0.199:8000
+#EXTINF:-1 group-title="江苏频道",徐州3
+http://kouki.pro:8888/rtp/239.49.0.211:8000
+#EXTINF:-1 group-title="江苏频道",邳州综合
+http://kouki.pro:8888/rtp/239.49.0.182:8000
+#EXTINF:-1 group-title="江苏频道",睢宁综合
+http://kouki.pro:8888/rtp/239.49.0.239:8000
+#EXTINF:-1 group-title="江苏频道",新沂1
+http://kouki.pro:8888/rtp/239.49.0.238:8000
+#EXTINF:-1 group-title="江苏频道",沛县综合
+http://kouki.pro:8888/rtp/239.49.0.214:8000
+#EXTINF:-1 group-title="江苏频道",苏州5
+http://kouki.pro:8888/rtp/239.49.8.116:8000
+#EXTINF:-1 group-title="江苏频道",泰州1
+http://kouki.pro:8888/rtp/239.49.0.215:8000
+#EXTINF:-1 group-title="江苏频道",盐城-1
+http://kouki.pro:8888/rtp/239.49.8.30:8000
+#EXTINF:-1 group-title="江苏频道",南通1
+http://kouki.pro:8888/rtp/239.49.0.223:8000
+#EXTINF:-1 group-title="江苏频道",南通2
+http://kouki.pro:8888/rtp/239.49.0.224:8000
+#EXTINF:-1 group-title="江苏频道",南通3
+http://kouki.pro:8888/rtp/239.49.0.197:8000
+#EXTINF:-1 group-title="江苏频道",淮安综合
+http://kouki.pro:8888/rtp/239.49.0.204:8000
+#EXTINF:-1 group-title="江苏频道",淮安公共
+http://kouki.pro:8888/rtp/239.49.0.181:8000
+#EXTINF:-1 group-title="江苏频道",淮安影视娱乐
+http://kouki.pro:8888/rtp/239.49.0.192:8000
+#EXTINF:-1 group-title="江苏频道",泗洪综合
+http://kouki.pro:8888/rtp/239.49.0.195:8000
+#EXTINF:-1 group-title="江苏频道",东海综合
+http://kouki.pro:8888/rtp/239.49.0.121:8000
+#EXTINF:-1 group-title="江苏频道",赣榆综合
+http://kouki.pro:8888/rtp/239.49.0.241:8000
+#EXTINF:-1 group-title="江苏频道",常州综合
+http://kouki.pro:8888/rtp/239.49.0.221:9594
+#EXTINF:-1 group-title="江苏频道",常州都市
+http://kouki.pro:8888/rtp/239.49.0.220:9590
+#EXTINF:-1 group-title="江苏频道",常州生活
+http://kouki.pro:8888/rtp/239.49.0.219:9586
+#EXTINF:-1 group-title="江苏频道",常州公共
+http://kouki.pro:8888/rtp/239.49.0.218:9582
+#EXTINF:-1 group-title="江苏频道",镇江教育民生
+http://kouki.pro:8888/rtp/239.49.1.73:8000
+#EXTINF:-1 group-title="其他频道",睛彩竞技
+http://kouki.pro:8888/rtp/239.49.8.39:8000
+#EXTINF:-1 group-title="其他频道",睛彩篮球
+http://kouki.pro:8888/rtp/239.49.8.42:8000
+#EXTINF:-1 group-title="其他频道",睛彩青少
+http://kouki.pro:8888/rtp/239.49.8.46:8000
+#EXTINF:-1 group-title="其他频道",睛彩广场舞
+http://kouki.pro:8888/rtp/239.49.8.64:8000
+#EXTINF:-1 group-title="其他频道",CETV-1
+http://kouki.pro:8888/rtp/239.49.8.115:8000
+#EXTINF:-1 group-title="其他频道",CETV-4
+http://kouki.pro:8888/rtp/239.49.0.125:8000
+#EXTINF:-1 group-title="其他频道",欢笑剧场4K
+http://kouki.pro:8888/rtp/239.49.8.106:8000
+#EXTINF:-1 group-title="其他频道",游戏风云
+http://kouki.pro:8888/rtp/239.49.8.41:8012
+#EXTINF:-1 group-title="其他频道",卡酷少儿
+http://kouki.pro:8888/rtp/239.49.0.148:8000
+#EXTINF:-1 group-title="其他频道",金鹰卡通
+http://kouki.pro:8888/rtp/239.49.8.33:8000
+#EXTINF:-1 group-title="其他频道",金鹰纪实
+http://kouki.pro:8888/rtp/239.49.8.79:8000
+#EXTINF:-1 group-title="其他频道",快乐垂钓
+http://kouki.pro:8888/rtp/239.49.0.114:8000
+#EXTINF:-1 group-title="其他频道",茶频道
+http://kouki.pro:8888/rtp/239.49.0.146:8000
+#EXTINF:-1 group-title="其他频道",山东教育卫视
+http://kouki.pro:8888/rtp/239.49.0.252:8000
+#EXTINF:-1 group-title="其他频道",梨园频道
+http://kouki.pro:8888/rtp/239.49.8.193:8000
+#EXTINF:-1 group-title="其他频道",武术世界
+http://kouki.pro:8888/rtp/239.49.0.205:8000
+#EXTINF:-1 group-title="其他频道",文物宝库
+http://kouki.pro:8888/rtp/239.49.0.209:8000
+#EXTINF:-1 group-title="其他频道",都市剧场
+http://kouki.pro:8888/rtp/239.49.0.99:8000
+#EXTINF:-1 group-title="其他频道",动漫秀场
+http://kouki.pro:8888/rtp/239.49.8.43:8028
+#EXTINF:-1 group-title="其他频道",乐游
+http://kouki.pro:8888/rtp/239.49.8.44:8036
+#EXTINF:-1 group-title="其他频道",生活时尚
+http://kouki.pro:8888/rtp/239.49.0.97:8000
+#EXTINF:-1 group-title="其他频道",法治天地
+http://kouki.pro:8888/rtp/239.49.0.96:8000
+#EXTINF:-1 group-title="其他频道",财富天下
+http://kouki.pro:8888/rtp/239.49.0.166:9322
+#EXTINF:-1 group-title="其他频道",东方财经
+http://kouki.pro:8888/rtp/239.49.0.95:8000
+#EXTINF:-1 group-title="其他频道",四海钓鱼
+http://kouki.pro:8888/rtp/239.49.1.80:8000
+#EXTINF:-1 group-title="其他频道",天元围棋
+http://kouki.pro:8888/rtp/239.49.1.79:8000
+#EXTINF:-1 group-title="其他频道",好享购物
+http://kouki.pro:8888/rtp/239.49.8.121:8000
+#EXTINF:-1 group-title="其他频道",聚鲨环球精选
+http://kouki.pro:8888/rtp/239.49.8.123:8000
+
+#EXTINF:-1 group-title="央视频道",CCTV-1
+http://www.nteea.online:8848/rtp/239.49.8.19:9614
+#EXTINF:-1 group-title="央视频道",CCTV-2
+http://www.nteea.online:8848/rtp/239.49.8.50:9802
+#EXTINF:-1 group-title="央视频道",CCTV-3
+http://www.nteea.online:8848/rtp/239.49.8.74:8000
+#EXTINF:-1 group-title="央视频道",CCTV-4
+http://www.nteea.online:8848/rtp/239.49.8.51:9806
+#EXTINF:-1 group-title="央视频道",CCTV-5
+http://www.nteea.online:8848/rtp/239.49.8.75:8000
+#EXTINF:-1 group-title="央视频道",CCTV-5+
+http://www.nteea.online:8848/rtp/239.49.8.18:9610
+#EXTINF:-1 group-title="央视频道",CCTV-6
+http://www.nteea.online:8848/rtp/239.49.8.76:8000
+#EXTINF:-1 group-title="央视频道",CCTV-7
+http://www.nteea.online:8848/rtp/239.49.0.126:8000
+#EXTINF:-1 group-title="央视频道",CCTV-8
+http://www.nteea.online:8848/rtp/239.49.8.77:8000
+#EXTINF:-1 group-title="央视频道",CCTV-9
+http://www.nteea.online:8848/rtp/239.49.8.53:9814
+#EXTINF:-1 group-title="央视频道",CCTV-10
+http://www.nteea.online:8848/rtp/239.49.8.54:9818
+#EXTINF:-1 group-title="央视频道",CCTV-11
+http://www.nteea.online:8848/rtp/239.49.0.127:8000
+#EXTINF:-1 group-title="央视频道",CCTV-12
+http://www.nteea.online:8848/rtp/239.49.8.55:9822
+#EXTINF:-1 group-title="央视频道",CCTV-13
+http://www.nteea.online:8848/rtp/239.49.8.109:8000
+#EXTINF:-1 group-title="央视频道",CCTV-14
+http://www.nteea.online:8848/rtp/239.49.8.56:9826
+#EXTINF:-1 group-title="央视频道",CCTV-15
+http://www.nteea.online:8848/rtp/239.49.0.128:8000
+#EXTINF:-1 group-title="央视频道",CCTV-16
+http://www.nteea.online:8848/rtp/239.49.0.109:8000
+#EXTINF:-1 group-title="央视频道",CCTV-17
+http://www.nteea.online:8848/rtp/239.49.8.52:9810
+#EXTINF:-1 group-title="央视频道",CCTV-4K
+http://www.nteea.online:8848/rtp/239.49.0.82:8000
+#EXTINF:-1 group-title="央视频道",CGTN俄语
+http://www.nteea.online:8848/rtp/239.49.0.111:8000
+#EXTINF:-1 group-title="央视频道",CGTN法语
+http://www.nteea.online:8848/rtp/239.49.1.31:8000
+#EXTINF:-1 group-title="央视频道",中国天气
+http://www.nteea.online:8848/rtp/239.49.0.94:8000
+#EXTINF:-1 group-title="卫视频道",江苏卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.62:8000
+#EXTINF:-1 group-title="卫视频道",北京卫视 4K
+http://www.nteea.online:8848/rtp/239.49.0.253:8000
+#EXTINF:-1 group-title="卫视频道",东方卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.69:8000
+#EXTINF:-1 group-title="卫视频道",浙江卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.63:8000
+#EXTINF:-1 group-title="卫视频道",山东卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.71:8000
+#EXTINF:-1 group-title="卫视频道",广东卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.26:8000
+#EXTINF:-1 group-title="卫视频道",深圳卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.28:8000
+#EXTINF:-1 group-title="卫视频道",四川卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.65:8000
+#EXTINF:-1 group-title="卫视频道",湖南卫视 4K
+http://www.nteea.online:8848/rtp/239.49.1.67:8000
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://www.nteea.online:8848/rtp/239.49.8.35:8620
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://www.nteea.online:8848/rtp/239.49.8.114:8000
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://www.nteea.online:8848/rtp/239.49.8.29:8000
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://www.nteea.online:8848/rtp/239.49.8.80:8000
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://www.nteea.online:8848/rtp/239.49.8.8:9632
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://www.nteea.online:8848/rtp/239.49.8.10:8000
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://www.nteea.online:8848/rtp/239.49.8.111:8000
+#EXTINF:-1 group-title="卫视频道",云南卫视
+http://www.nteea.online:8848/rtp/239.49.0.177:8000
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://www.nteea.online:8848/rtp/239.49.8.49:8000
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://www.nteea.online:8848/rtp/239.49.8.57:9830
+#EXTINF:-1 group-title="卫视频道",东南卫视
+http://www.nteea.online:8848/rtp/239.49.8.112:8000
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://www.nteea.online:8848/rtp/239.49.8.48:8000
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://www.nteea.online:8848/rtp/239.49.8.113:8000
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://www.nteea.online:8848/rtp/239.49.8.14:9426
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://www.nteea.online:8848/rtp/239.49.8.83:8000
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
+http://www.nteea.online:8848/rtp/239.49.1.60:8000
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://www.nteea.online:8848/rtp/239.49.0.172:8000
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://www.nteea.online:8848/rtp/239.49.1.57:8000
+#EXTINF:-1 group-title="卫视频道",兵团卫视
+http://www.nteea.online:8848/rtp/239.49.1.58:8000
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://www.nteea.online:8848/rtp/239.49.1.75:8000
+#EXTINF:-1 group-title="卫视频道",陕西卫视
+http://www.nteea.online:8848/rtp/239.49.1.74:8000
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://www.nteea.online:8848/rtp/239.49.1.56:8000
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://www.nteea.online:8848/rtp/239.49.0.67:8528
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://www.nteea.online:8848/rtp/239.49.0.69:8544
+#EXTINF:-1 group-title="卫视频道",三沙卫视
+http://www.nteea.online:8848/rtp/239.49.0.167:8000
+#EXTINF:-1 group-title="江苏频道",江苏卫视
+http://www.nteea.online:8848/rtp/239.49.8.16:9602
+#EXTINF:-1 group-title="江苏频道",江苏城市
+http://www.nteea.online:8848/rtp/239.49.8.107:8000
+#EXTINF:-1 group-title="江苏频道",江苏综艺
+http://www.nteea.online:8848/rtp/239.49.8.108:8000
+#EXTINF:-1 group-title="江苏频道",江苏体育休闲
+http://www.nteea.online:8848/rtp/239.49.8.117:8000
+#EXTINF:-1 group-title="江苏频道",江苏影视
+http://www.nteea.online:8848/rtp/239.49.8.118:8000
+#EXTINF:-1 group-title="江苏频道",江苏优漫卡通
+http://www.nteea.online:8848/rtp/239.49.8.119:8000
+#EXTINF:-1 group-title="江苏频道",江苏新闻
+http://www.nteea.online:8848/rtp/239.49.8.120:8000
+#EXTINF:-1 group-title="江苏频道",江苏教育
+http://www.nteea.online:8848/rtp/239.49.8.122:8000
+#EXTINF:-1 group-title="江苏频道",江苏国际
+http://www.nteea.online:8848/rtp/239.49.1.81:8000
+#EXTINF:-1 group-title="江苏频道",南京新闻综合
+http://www.nteea.online:8848/rtp/239.49.0.25:8192
+#EXTINF:-1 group-title="江苏频道",南京十八
+http://www.nteea.online:8848/rtp/239.49.0.26:8200
+#EXTINF:-1 group-title="江苏频道",南京影视
+http://www.nteea.online:8848/rtp/239.49.0.24:8000
+#EXTINF:-1 group-title="江苏频道",南京文旅记录
+http://www.nteea.online:8848/rtp/239.49.0.38:8000
+#EXTINF:-1 group-title="江苏频道",南京少儿
+http://www.nteea.online:8848/rtp/239.49.0.45:8000
+#EXTINF:-1 group-title="江苏频道",高淳新闻
+http://www.nteea.online:8848/rtp/239.49.0.74:8000
+#EXTINF:-1 group-title="江苏频道",徐州1
+http://www.nteea.online:8848/rtp/239.49.0.203:8000
+#EXTINF:-1 group-title="江苏频道",徐州2
+http://www.nteea.online:8848/rtp/239.49.0.199:8000
+#EXTINF:-1 group-title="江苏频道",徐州3
+http://www.nteea.online:8848/rtp/239.49.0.211:8000
+#EXTINF:-1 group-title="江苏频道",邳州综合
+http://www.nteea.online:8848/rtp/239.49.0.182:8000
+#EXTINF:-1 group-title="江苏频道",睢宁综合
+http://www.nteea.online:8848/rtp/239.49.0.239:8000
+#EXTINF:-1 group-title="江苏频道",新沂1
+http://www.nteea.online:8848/rtp/239.49.0.238:8000
+#EXTINF:-1 group-title="江苏频道",沛县综合
+http://www.nteea.online:8848/rtp/239.49.0.214:8000
+#EXTINF:-1 group-title="江苏频道",苏州5
+http://www.nteea.online:8848/rtp/239.49.8.116:8000
+#EXTINF:-1 group-title="江苏频道",泰州1
+http://www.nteea.online:8848/rtp/239.49.0.215:8000
+#EXTINF:-1 group-title="江苏频道",盐城-1
+http://www.nteea.online:8848/rtp/239.49.8.30:8000
+#EXTINF:-1 group-title="江苏频道",南通1
+http://www.nteea.online:8848/rtp/239.49.0.223:8000
+#EXTINF:-1 group-title="江苏频道",南通2
+http://www.nteea.online:8848/rtp/239.49.0.224:8000
+#EXTINF:-1 group-title="江苏频道",南通3
+http://www.nteea.online:8848/rtp/239.49.0.197:8000
+#EXTINF:-1 group-title="江苏频道",淮安综合
+http://www.nteea.online:8848/rtp/239.49.0.204:8000
+#EXTINF:-1 group-title="江苏频道",淮安公共
+http://www.nteea.online:8848/rtp/239.49.0.181:8000
+#EXTINF:-1 group-title="江苏频道",淮安影视娱乐
+http://www.nteea.online:8848/rtp/239.49.0.192:8000
+#EXTINF:-1 group-title="江苏频道",泗洪综合
+http://www.nteea.online:8848/rtp/239.49.0.195:8000
+#EXTINF:-1 group-title="江苏频道",东海综合
+http://www.nteea.online:8848/rtp/239.49.0.121:8000
+#EXTINF:-1 group-title="江苏频道",赣榆综合
+http://www.nteea.online:8848/rtp/239.49.0.241:8000
+#EXTINF:-1 group-title="江苏频道",常州综合
+http://www.nteea.online:8848/rtp/239.49.0.221:9594
+#EXTINF:-1 group-title="江苏频道",常州都市
+http://www.nteea.online:8848/rtp/239.49.0.220:9590
+#EXTINF:-1 group-title="江苏频道",常州生活
+http://www.nteea.online:8848/rtp/239.49.0.219:9586
+#EXTINF:-1 group-title="江苏频道",常州公共
+http://www.nteea.online:8848/rtp/239.49.0.218:9582
+#EXTINF:-1 group-title="江苏频道",镇江教育民生
+http://www.nteea.online:8848/rtp/239.49.1.73:8000
+#EXTINF:-1 group-title="其他频道",睛彩竞技
+http://www.nteea.online:8848/rtp/239.49.8.39:8000
+#EXTINF:-1 group-title="其他频道",睛彩篮球
+http://www.nteea.online:8848/rtp/239.49.8.42:8000
+#EXTINF:-1 group-title="其他频道",睛彩青少
+http://www.nteea.online:8848/rtp/239.49.8.46:8000
+#EXTINF:-1 group-title="其他频道",睛彩广场舞
+http://www.nteea.online:8848/rtp/239.49.8.64:8000
+#EXTINF:-1 group-title="其他频道",CETV-1
+http://www.nteea.online:8848/rtp/239.49.8.115:8000
+#EXTINF:-1 group-title="其他频道",CETV-4
+http://www.nteea.online:8848/rtp/239.49.0.125:8000
+#EXTINF:-1 group-title="其他频道",欢笑剧场4K
+http://www.nteea.online:8848/rtp/239.49.8.106:8000
+#EXTINF:-1 group-title="其他频道",游戏风云
+http://www.nteea.online:8848/rtp/239.49.8.41:8012
+#EXTINF:-1 group-title="其他频道",卡酷少儿
+http://www.nteea.online:8848/rtp/239.49.0.148:8000
+#EXTINF:-1 group-title="其他频道",金鹰卡通
+http://www.nteea.online:8848/rtp/239.49.8.33:8000
+#EXTINF:-1 group-title="其他频道",金鹰纪实
+http://www.nteea.online:8848/rtp/239.49.8.79:8000
+#EXTINF:-1 group-title="其他频道",快乐垂钓
+http://www.nteea.online:8848/rtp/239.49.0.114:8000
+#EXTINF:-1 group-title="其他频道",茶频道
+http://www.nteea.online:8848/rtp/239.49.0.146:8000
+#EXTINF:-1 group-title="其他频道",山东教育卫视
+http://www.nteea.online:8848/rtp/239.49.0.252:8000
+#EXTINF:-1 group-title="其他频道",梨园频道
+http://www.nteea.online:8848/rtp/239.49.8.193:8000
+#EXTINF:-1 group-title="其他频道",武术世界
+http://www.nteea.online:8848/rtp/239.49.0.205:8000
+#EXTINF:-1 group-title="其他频道",文物宝库
+http://www.nteea.online:8848/rtp/239.49.0.209:8000
+#EXTINF:-1 group-title="其他频道",都市剧场
+http://www.nteea.online:8848/rtp/239.49.0.99:8000
+#EXTINF:-1 group-title="其他频道",动漫秀场
+http://www.nteea.online:8848/rtp/239.49.8.43:8028
+#EXTINF:-1 group-title="其他频道",乐游
+http://www.nteea.online:8848/rtp/239.49.8.44:8036
+#EXTINF:-1 group-title="其他频道",生活时尚
+http://www.nteea.online:8848/rtp/239.49.0.97:8000
+#EXTINF:-1 group-title="其他频道",法治天地
+http://www.nteea.online:8848/rtp/239.49.0.96:8000
+#EXTINF:-1 group-title="其他频道",财富天下
+http://www.nteea.online:8848/rtp/239.49.0.166:9322
+#EXTINF:-1 group-title="其他频道",东方财经
+http://www.nteea.online:8848/rtp/239.49.0.95:8000
+#EXTINF:-1 group-title="其他频道",四海钓鱼
+http://www.nteea.online:8848/rtp/239.49.1.80:8000
+#EXTINF:-1 group-title="其他频道",天元围棋
+http://www.nteea.online:8848/rtp/239.49.1.79:8000
+#EXTINF:-1 group-title="其他频道",好享购物
+http://www.nteea.online:8848/rtp/239.49.8.121:8000
+#EXTINF:-1 group-title="其他频道",聚鲨环球精选
+http://www.nteea.online:8848/rtp/239.49.8.123:8000
 
 #EXTINF:-1 group-title="央视频道",CCTV-1
 http://speed.hjteam.cn:4022/rtp/239.49.8.19:9614
@@ -1977,498 +2718,251 @@ http://www.jstxsheng.com:28088/rtp/239.49.8.121:8000
 http://www.jstxsheng.com:28088/rtp/239.49.8.123:8000
 
 #EXTINF:-1 group-title="央视频道",CCTV-1
-http://z.d4p.cn:8000/rtp/239.49.8.19:9614
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.19:9614
 #EXTINF:-1 group-title="央视频道",CCTV-2
-http://z.d4p.cn:8000/rtp/239.49.8.50:9802
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.50:9802
 #EXTINF:-1 group-title="央视频道",CCTV-3
-http://z.d4p.cn:8000/rtp/239.49.8.74:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.74:8000
 #EXTINF:-1 group-title="央视频道",CCTV-4
-http://z.d4p.cn:8000/rtp/239.49.8.51:9806
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.51:9806
 #EXTINF:-1 group-title="央视频道",CCTV-5
-http://z.d4p.cn:8000/rtp/239.49.8.75:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.75:8000
 #EXTINF:-1 group-title="央视频道",CCTV-5+
-http://z.d4p.cn:8000/rtp/239.49.8.18:9610
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.18:9610
 #EXTINF:-1 group-title="央视频道",CCTV-6
-http://z.d4p.cn:8000/rtp/239.49.8.76:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.76:8000
 #EXTINF:-1 group-title="央视频道",CCTV-7
-http://z.d4p.cn:8000/rtp/239.49.0.126:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.126:8000
 #EXTINF:-1 group-title="央视频道",CCTV-8
-http://z.d4p.cn:8000/rtp/239.49.8.77:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.77:8000
 #EXTINF:-1 group-title="央视频道",CCTV-9
-http://z.d4p.cn:8000/rtp/239.49.8.53:9814
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.53:9814
 #EXTINF:-1 group-title="央视频道",CCTV-10
-http://z.d4p.cn:8000/rtp/239.49.8.54:9818
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.54:9818
 #EXTINF:-1 group-title="央视频道",CCTV-11
-http://z.d4p.cn:8000/rtp/239.49.0.127:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.127:8000
 #EXTINF:-1 group-title="央视频道",CCTV-12
-http://z.d4p.cn:8000/rtp/239.49.8.55:9822
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.55:9822
 #EXTINF:-1 group-title="央视频道",CCTV-13
-http://z.d4p.cn:8000/rtp/239.49.8.109:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.109:8000
 #EXTINF:-1 group-title="央视频道",CCTV-14
-http://z.d4p.cn:8000/rtp/239.49.8.56:9826
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.56:9826
 #EXTINF:-1 group-title="央视频道",CCTV-15
-http://z.d4p.cn:8000/rtp/239.49.0.128:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.128:8000
 #EXTINF:-1 group-title="央视频道",CCTV-16
-http://z.d4p.cn:8000/rtp/239.49.0.109:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.109:8000
 #EXTINF:-1 group-title="央视频道",CCTV-17
-http://z.d4p.cn:8000/rtp/239.49.8.52:9810
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.52:9810
 #EXTINF:-1 group-title="央视频道",CCTV-4K
-http://z.d4p.cn:8000/rtp/239.49.0.82:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.82:8000
 #EXTINF:-1 group-title="央视频道",CGTN俄语
-http://z.d4p.cn:8000/rtp/239.49.0.111:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.111:8000
 #EXTINF:-1 group-title="央视频道",CGTN法语
-http://z.d4p.cn:8000/rtp/239.49.1.31:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.31:8000
 #EXTINF:-1 group-title="央视频道",中国天气
-http://z.d4p.cn:8000/rtp/239.49.0.94:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.94:8000
 #EXTINF:-1 group-title="卫视频道",江苏卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.62:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.62:8000
 #EXTINF:-1 group-title="卫视频道",北京卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.0.253:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.253:8000
 #EXTINF:-1 group-title="卫视频道",东方卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.69:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.69:8000
 #EXTINF:-1 group-title="卫视频道",浙江卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.63:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.63:8000
 #EXTINF:-1 group-title="卫视频道",山东卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.71:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.71:8000
 #EXTINF:-1 group-title="卫视频道",广东卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.26:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.26:8000
 #EXTINF:-1 group-title="卫视频道",深圳卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.28:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.28:8000
 #EXTINF:-1 group-title="卫视频道",四川卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.65:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.65:8000
 #EXTINF:-1 group-title="卫视频道",湖南卫视 4K
-http://z.d4p.cn:8000/rtp/239.49.1.67:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.67:8000
 #EXTINF:-1 group-title="卫视频道",天津卫视
-http://z.d4p.cn:8000/rtp/239.49.8.35:8620
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.35:8620
 #EXTINF:-1 group-title="卫视频道",河北卫视
-http://z.d4p.cn:8000/rtp/239.49.8.114:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.114:8000
 #EXTINF:-1 group-title="卫视频道",河南卫视
-http://z.d4p.cn:8000/rtp/239.49.8.29:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.29:8000
 #EXTINF:-1 group-title="卫视频道",安徽卫视
-http://z.d4p.cn:8000/rtp/239.49.8.80:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.80:8000
 #EXTINF:-1 group-title="卫视频道",湖北卫视
-http://z.d4p.cn:8000/rtp/239.49.8.8:9632
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.8:9632
 #EXTINF:-1 group-title="卫视频道",广西卫视
-http://z.d4p.cn:8000/rtp/239.49.8.10:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.10:8000
 #EXTINF:-1 group-title="卫视频道",江西卫视
-http://z.d4p.cn:8000/rtp/239.49.8.111:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.111:8000
 #EXTINF:-1 group-title="卫视频道",云南卫视
-http://z.d4p.cn:8000/rtp/239.49.0.177:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.177:8000
 #EXTINF:-1 group-title="卫视频道",贵州卫视
-http://z.d4p.cn:8000/rtp/239.49.8.49:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.49:8000
 #EXTINF:-1 group-title="卫视频道",重庆卫视
-http://z.d4p.cn:8000/rtp/239.49.8.57:9830
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.57:9830
 #EXTINF:-1 group-title="卫视频道",东南卫视
-http://z.d4p.cn:8000/rtp/239.49.8.112:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.112:8000
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://z.d4p.cn:8000/rtp/239.49.8.48:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.48:8000
 #EXTINF:-1 group-title="卫视频道",吉林卫视
-http://z.d4p.cn:8000/rtp/239.49.8.113:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.113:8000
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://z.d4p.cn:8000/rtp/239.49.8.14:9426
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.14:9426
 #EXTINF:-1 group-title="卫视频道",海南卫视
-http://z.d4p.cn:8000/rtp/239.49.8.83:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.83:8000
 #EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://z.d4p.cn:8000/rtp/239.49.1.60:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.60:8000
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://z.d4p.cn:8000/rtp/239.49.0.172:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.172:8000
 #EXTINF:-1 group-title="卫视频道",新疆卫视
-http://z.d4p.cn:8000/rtp/239.49.1.57:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.57:8000
 #EXTINF:-1 group-title="卫视频道",兵团卫视
-http://z.d4p.cn:8000/rtp/239.49.1.58:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.58:8000
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://z.d4p.cn:8000/rtp/239.49.1.75:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.75:8000
 #EXTINF:-1 group-title="卫视频道",陕西卫视
-http://z.d4p.cn:8000/rtp/239.49.1.74:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.74:8000
 #EXTINF:-1 group-title="卫视频道",西藏卫视
-http://z.d4p.cn:8000/rtp/239.49.1.56:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.56:8000
 #EXTINF:-1 group-title="卫视频道",山西卫视
-http://z.d4p.cn:8000/rtp/239.49.0.67:8528
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.67:8528
 #EXTINF:-1 group-title="卫视频道",青海卫视
-http://z.d4p.cn:8000/rtp/239.49.0.69:8544
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.69:8544
 #EXTINF:-1 group-title="卫视频道",三沙卫视
-http://z.d4p.cn:8000/rtp/239.49.0.167:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.167:8000
 #EXTINF:-1 group-title="江苏频道",江苏卫视
-http://z.d4p.cn:8000/rtp/239.49.8.16:9602
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.16:9602
 #EXTINF:-1 group-title="江苏频道",江苏城市
-http://z.d4p.cn:8000/rtp/239.49.8.107:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.107:8000
 #EXTINF:-1 group-title="江苏频道",江苏综艺
-http://z.d4p.cn:8000/rtp/239.49.8.108:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.108:8000
 #EXTINF:-1 group-title="江苏频道",江苏体育休闲
-http://z.d4p.cn:8000/rtp/239.49.8.117:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.117:8000
 #EXTINF:-1 group-title="江苏频道",江苏影视
-http://z.d4p.cn:8000/rtp/239.49.8.118:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.118:8000
 #EXTINF:-1 group-title="江苏频道",江苏优漫卡通
-http://z.d4p.cn:8000/rtp/239.49.8.119:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.119:8000
 #EXTINF:-1 group-title="江苏频道",江苏新闻
-http://z.d4p.cn:8000/rtp/239.49.8.120:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.120:8000
 #EXTINF:-1 group-title="江苏频道",江苏教育
-http://z.d4p.cn:8000/rtp/239.49.8.122:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.122:8000
 #EXTINF:-1 group-title="江苏频道",江苏国际
-http://z.d4p.cn:8000/rtp/239.49.1.81:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.81:8000
 #EXTINF:-1 group-title="江苏频道",南京新闻综合
-http://z.d4p.cn:8000/rtp/239.49.0.25:8192
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.25:8192
 #EXTINF:-1 group-title="江苏频道",南京十八
-http://z.d4p.cn:8000/rtp/239.49.0.26:8200
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.26:8200
 #EXTINF:-1 group-title="江苏频道",南京影视
-http://z.d4p.cn:8000/rtp/239.49.0.24:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.24:8000
 #EXTINF:-1 group-title="江苏频道",南京文旅记录
-http://z.d4p.cn:8000/rtp/239.49.0.38:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.38:8000
 #EXTINF:-1 group-title="江苏频道",南京少儿
-http://z.d4p.cn:8000/rtp/239.49.0.45:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.45:8000
 #EXTINF:-1 group-title="江苏频道",高淳新闻
-http://z.d4p.cn:8000/rtp/239.49.0.74:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.74:8000
 #EXTINF:-1 group-title="江苏频道",徐州1
-http://z.d4p.cn:8000/rtp/239.49.0.203:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.203:8000
 #EXTINF:-1 group-title="江苏频道",徐州2
-http://z.d4p.cn:8000/rtp/239.49.0.199:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.199:8000
 #EXTINF:-1 group-title="江苏频道",徐州3
-http://z.d4p.cn:8000/rtp/239.49.0.211:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.211:8000
 #EXTINF:-1 group-title="江苏频道",邳州综合
-http://z.d4p.cn:8000/rtp/239.49.0.182:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.182:8000
 #EXTINF:-1 group-title="江苏频道",睢宁综合
-http://z.d4p.cn:8000/rtp/239.49.0.239:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.239:8000
 #EXTINF:-1 group-title="江苏频道",新沂1
-http://z.d4p.cn:8000/rtp/239.49.0.238:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.238:8000
 #EXTINF:-1 group-title="江苏频道",沛县综合
-http://z.d4p.cn:8000/rtp/239.49.0.214:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.214:8000
 #EXTINF:-1 group-title="江苏频道",苏州5
-http://z.d4p.cn:8000/rtp/239.49.8.116:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.116:8000
 #EXTINF:-1 group-title="江苏频道",泰州1
-http://z.d4p.cn:8000/rtp/239.49.0.215:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.215:8000
 #EXTINF:-1 group-title="江苏频道",盐城-1
-http://z.d4p.cn:8000/rtp/239.49.8.30:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.30:8000
 #EXTINF:-1 group-title="江苏频道",南通1
-http://z.d4p.cn:8000/rtp/239.49.0.223:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.223:8000
 #EXTINF:-1 group-title="江苏频道",南通2
-http://z.d4p.cn:8000/rtp/239.49.0.224:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.224:8000
 #EXTINF:-1 group-title="江苏频道",南通3
-http://z.d4p.cn:8000/rtp/239.49.0.197:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.197:8000
 #EXTINF:-1 group-title="江苏频道",淮安综合
-http://z.d4p.cn:8000/rtp/239.49.0.204:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.204:8000
 #EXTINF:-1 group-title="江苏频道",淮安公共
-http://z.d4p.cn:8000/rtp/239.49.0.181:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.181:8000
 #EXTINF:-1 group-title="江苏频道",淮安影视娱乐
-http://z.d4p.cn:8000/rtp/239.49.0.192:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.192:8000
 #EXTINF:-1 group-title="江苏频道",泗洪综合
-http://z.d4p.cn:8000/rtp/239.49.0.195:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.195:8000
 #EXTINF:-1 group-title="江苏频道",东海综合
-http://z.d4p.cn:8000/rtp/239.49.0.121:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.121:8000
 #EXTINF:-1 group-title="江苏频道",赣榆综合
-http://z.d4p.cn:8000/rtp/239.49.0.241:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.241:8000
 #EXTINF:-1 group-title="江苏频道",常州综合
-http://z.d4p.cn:8000/rtp/239.49.0.221:9594
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.221:9594
 #EXTINF:-1 group-title="江苏频道",常州都市
-http://z.d4p.cn:8000/rtp/239.49.0.220:9590
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.220:9590
 #EXTINF:-1 group-title="江苏频道",常州生活
-http://z.d4p.cn:8000/rtp/239.49.0.219:9586
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.219:9586
 #EXTINF:-1 group-title="江苏频道",常州公共
-http://z.d4p.cn:8000/rtp/239.49.0.218:9582
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.218:9582
 #EXTINF:-1 group-title="江苏频道",镇江教育民生
-http://z.d4p.cn:8000/rtp/239.49.1.73:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.73:8000
 #EXTINF:-1 group-title="其他频道",睛彩竞技
-http://z.d4p.cn:8000/rtp/239.49.8.39:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.39:8000
 #EXTINF:-1 group-title="其他频道",睛彩篮球
-http://z.d4p.cn:8000/rtp/239.49.8.42:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.42:8000
 #EXTINF:-1 group-title="其他频道",睛彩青少
-http://z.d4p.cn:8000/rtp/239.49.8.46:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.46:8000
 #EXTINF:-1 group-title="其他频道",睛彩广场舞
-http://z.d4p.cn:8000/rtp/239.49.8.64:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.64:8000
 #EXTINF:-1 group-title="其他频道",CETV-1
-http://z.d4p.cn:8000/rtp/239.49.8.115:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.115:8000
 #EXTINF:-1 group-title="其他频道",CETV-4
-http://z.d4p.cn:8000/rtp/239.49.0.125:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.125:8000
 #EXTINF:-1 group-title="其他频道",欢笑剧场4K
-http://z.d4p.cn:8000/rtp/239.49.8.106:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.106:8000
 #EXTINF:-1 group-title="其他频道",游戏风云
-http://z.d4p.cn:8000/rtp/239.49.8.41:8012
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.41:8012
 #EXTINF:-1 group-title="其他频道",卡酷少儿
-http://z.d4p.cn:8000/rtp/239.49.0.148:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.148:8000
 #EXTINF:-1 group-title="其他频道",金鹰卡通
-http://z.d4p.cn:8000/rtp/239.49.8.33:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.33:8000
 #EXTINF:-1 group-title="其他频道",金鹰纪实
-http://z.d4p.cn:8000/rtp/239.49.8.79:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.79:8000
 #EXTINF:-1 group-title="其他频道",快乐垂钓
-http://z.d4p.cn:8000/rtp/239.49.0.114:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.114:8000
 #EXTINF:-1 group-title="其他频道",茶频道
-http://z.d4p.cn:8000/rtp/239.49.0.146:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.146:8000
 #EXTINF:-1 group-title="其他频道",山东教育卫视
-http://z.d4p.cn:8000/rtp/239.49.0.252:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.252:8000
 #EXTINF:-1 group-title="其他频道",梨园频道
-http://z.d4p.cn:8000/rtp/239.49.8.193:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.193:8000
 #EXTINF:-1 group-title="其他频道",武术世界
-http://z.d4p.cn:8000/rtp/239.49.0.205:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.205:8000
 #EXTINF:-1 group-title="其他频道",文物宝库
-http://z.d4p.cn:8000/rtp/239.49.0.209:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.209:8000
 #EXTINF:-1 group-title="其他频道",都市剧场
-http://z.d4p.cn:8000/rtp/239.49.0.99:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.99:8000
 #EXTINF:-1 group-title="其他频道",动漫秀场
-http://z.d4p.cn:8000/rtp/239.49.8.43:8028
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.43:8028
 #EXTINF:-1 group-title="其他频道",乐游
-http://z.d4p.cn:8000/rtp/239.49.8.44:8036
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.44:8036
 #EXTINF:-1 group-title="其他频道",生活时尚
-http://z.d4p.cn:8000/rtp/239.49.0.97:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.97:8000
 #EXTINF:-1 group-title="其他频道",法治天地
-http://z.d4p.cn:8000/rtp/239.49.0.96:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.96:8000
 #EXTINF:-1 group-title="其他频道",财富天下
-http://z.d4p.cn:8000/rtp/239.49.0.166:9322
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.166:9322
 #EXTINF:-1 group-title="其他频道",东方财经
-http://z.d4p.cn:8000/rtp/239.49.0.95:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.0.95:8000
 #EXTINF:-1 group-title="其他频道",四海钓鱼
-http://z.d4p.cn:8000/rtp/239.49.1.80:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.80:8000
 #EXTINF:-1 group-title="其他频道",天元围棋
-http://z.d4p.cn:8000/rtp/239.49.1.79:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.1.79:8000
 #EXTINF:-1 group-title="其他频道",好享购物
-http://z.d4p.cn:8000/rtp/239.49.8.121:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.121:8000
 #EXTINF:-1 group-title="其他频道",聚鲨环球精选
-http://z.d4p.cn:8000/rtp/239.49.8.123:8000
-
-#EXTINF:-1 group-title="央视频道",CCTV-1
-http://duanht.top:4000/rtp/239.49.8.19:9614
-#EXTINF:-1 group-title="央视频道",CCTV-2
-http://duanht.top:4000/rtp/239.49.8.50:9802
-#EXTINF:-1 group-title="央视频道",CCTV-3
-http://duanht.top:4000/rtp/239.49.8.74:8000
-#EXTINF:-1 group-title="央视频道",CCTV-4
-http://duanht.top:4000/rtp/239.49.8.51:9806
-#EXTINF:-1 group-title="央视频道",CCTV-5
-http://duanht.top:4000/rtp/239.49.8.75:8000
-#EXTINF:-1 group-title="央视频道",CCTV-5+
-http://duanht.top:4000/rtp/239.49.8.18:9610
-#EXTINF:-1 group-title="央视频道",CCTV-6
-http://duanht.top:4000/rtp/239.49.8.76:8000
-#EXTINF:-1 group-title="央视频道",CCTV-7
-http://duanht.top:4000/rtp/239.49.0.126:8000
-#EXTINF:-1 group-title="央视频道",CCTV-8
-http://duanht.top:4000/rtp/239.49.8.77:8000
-#EXTINF:-1 group-title="央视频道",CCTV-9
-http://duanht.top:4000/rtp/239.49.8.53:9814
-#EXTINF:-1 group-title="央视频道",CCTV-10
-http://duanht.top:4000/rtp/239.49.8.54:9818
-#EXTINF:-1 group-title="央视频道",CCTV-11
-http://duanht.top:4000/rtp/239.49.0.127:8000
-#EXTINF:-1 group-title="央视频道",CCTV-12
-http://duanht.top:4000/rtp/239.49.8.55:9822
-#EXTINF:-1 group-title="央视频道",CCTV-13
-http://duanht.top:4000/rtp/239.49.8.109:8000
-#EXTINF:-1 group-title="央视频道",CCTV-14
-http://duanht.top:4000/rtp/239.49.8.56:9826
-#EXTINF:-1 group-title="央视频道",CCTV-15
-http://duanht.top:4000/rtp/239.49.0.128:8000
-#EXTINF:-1 group-title="央视频道",CCTV-16
-http://duanht.top:4000/rtp/239.49.0.109:8000
-#EXTINF:-1 group-title="央视频道",CCTV-17
-http://duanht.top:4000/rtp/239.49.8.52:9810
-#EXTINF:-1 group-title="央视频道",CCTV-4K
-http://duanht.top:4000/rtp/239.49.0.82:8000
-#EXTINF:-1 group-title="央视频道",CGTN俄语
-http://duanht.top:4000/rtp/239.49.0.111:8000
-#EXTINF:-1 group-title="央视频道",CGTN法语
-http://duanht.top:4000/rtp/239.49.1.31:8000
-#EXTINF:-1 group-title="央视频道",中国天气
-http://duanht.top:4000/rtp/239.49.0.94:8000
-#EXTINF:-1 group-title="卫视频道",江苏卫视 4K
-http://duanht.top:4000/rtp/239.49.1.62:8000
-#EXTINF:-1 group-title="卫视频道",北京卫视 4K
-http://duanht.top:4000/rtp/239.49.0.253:8000
-#EXTINF:-1 group-title="卫视频道",东方卫视 4K
-http://duanht.top:4000/rtp/239.49.1.69:8000
-#EXTINF:-1 group-title="卫视频道",浙江卫视 4K
-http://duanht.top:4000/rtp/239.49.1.63:8000
-#EXTINF:-1 group-title="卫视频道",山东卫视 4K
-http://duanht.top:4000/rtp/239.49.1.71:8000
-#EXTINF:-1 group-title="卫视频道",广东卫视 4K
-http://duanht.top:4000/rtp/239.49.1.26:8000
-#EXTINF:-1 group-title="卫视频道",深圳卫视 4K
-http://duanht.top:4000/rtp/239.49.1.28:8000
-#EXTINF:-1 group-title="卫视频道",四川卫视 4K
-http://duanht.top:4000/rtp/239.49.1.65:8000
-#EXTINF:-1 group-title="卫视频道",湖南卫视 4K
-http://duanht.top:4000/rtp/239.49.1.67:8000
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://duanht.top:4000/rtp/239.49.8.35:8620
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://duanht.top:4000/rtp/239.49.8.114:8000
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://duanht.top:4000/rtp/239.49.8.29:8000
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://duanht.top:4000/rtp/239.49.8.80:8000
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://duanht.top:4000/rtp/239.49.8.8:9632
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://duanht.top:4000/rtp/239.49.8.10:8000
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://duanht.top:4000/rtp/239.49.8.111:8000
-#EXTINF:-1 group-title="卫视频道",云南卫视
-http://duanht.top:4000/rtp/239.49.0.177:8000
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://duanht.top:4000/rtp/239.49.8.49:8000
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://duanht.top:4000/rtp/239.49.8.57:9830
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://duanht.top:4000/rtp/239.49.8.112:8000
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://duanht.top:4000/rtp/239.49.8.48:8000
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://duanht.top:4000/rtp/239.49.8.113:8000
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://duanht.top:4000/rtp/239.49.8.14:9426
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://duanht.top:4000/rtp/239.49.8.83:8000
-#EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://duanht.top:4000/rtp/239.49.1.60:8000
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://duanht.top:4000/rtp/239.49.0.172:8000
-#EXTINF:-1 group-title="卫视频道",新疆卫视
-http://duanht.top:4000/rtp/239.49.1.57:8000
-#EXTINF:-1 group-title="卫视频道",兵团卫视
-http://duanht.top:4000/rtp/239.49.1.58:8000
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://duanht.top:4000/rtp/239.49.1.75:8000
-#EXTINF:-1 group-title="卫视频道",陕西卫视
-http://duanht.top:4000/rtp/239.49.1.74:8000
-#EXTINF:-1 group-title="卫视频道",西藏卫视
-http://duanht.top:4000/rtp/239.49.1.56:8000
-#EXTINF:-1 group-title="卫视频道",山西卫视
-http://duanht.top:4000/rtp/239.49.0.67:8528
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://duanht.top:4000/rtp/239.49.0.69:8544
-#EXTINF:-1 group-title="卫视频道",三沙卫视
-http://duanht.top:4000/rtp/239.49.0.167:8000
-#EXTINF:-1 group-title="江苏频道",江苏卫视
-http://duanht.top:4000/rtp/239.49.8.16:9602
-#EXTINF:-1 group-title="江苏频道",江苏城市
-http://duanht.top:4000/rtp/239.49.8.107:8000
-#EXTINF:-1 group-title="江苏频道",江苏综艺
-http://duanht.top:4000/rtp/239.49.8.108:8000
-#EXTINF:-1 group-title="江苏频道",江苏体育休闲
-http://duanht.top:4000/rtp/239.49.8.117:8000
-#EXTINF:-1 group-title="江苏频道",江苏影视
-http://duanht.top:4000/rtp/239.49.8.118:8000
-#EXTINF:-1 group-title="江苏频道",江苏优漫卡通
-http://duanht.top:4000/rtp/239.49.8.119:8000
-#EXTINF:-1 group-title="江苏频道",江苏新闻
-http://duanht.top:4000/rtp/239.49.8.120:8000
-#EXTINF:-1 group-title="江苏频道",江苏教育
-http://duanht.top:4000/rtp/239.49.8.122:8000
-#EXTINF:-1 group-title="江苏频道",江苏国际
-http://duanht.top:4000/rtp/239.49.1.81:8000
-#EXTINF:-1 group-title="江苏频道",南京新闻综合
-http://duanht.top:4000/rtp/239.49.0.25:8192
-#EXTINF:-1 group-title="江苏频道",南京十八
-http://duanht.top:4000/rtp/239.49.0.26:8200
-#EXTINF:-1 group-title="江苏频道",南京影视
-http://duanht.top:4000/rtp/239.49.0.24:8000
-#EXTINF:-1 group-title="江苏频道",南京文旅记录
-http://duanht.top:4000/rtp/239.49.0.38:8000
-#EXTINF:-1 group-title="江苏频道",南京少儿
-http://duanht.top:4000/rtp/239.49.0.45:8000
-#EXTINF:-1 group-title="江苏频道",高淳新闻
-http://duanht.top:4000/rtp/239.49.0.74:8000
-#EXTINF:-1 group-title="江苏频道",徐州1
-http://duanht.top:4000/rtp/239.49.0.203:8000
-#EXTINF:-1 group-title="江苏频道",徐州2
-http://duanht.top:4000/rtp/239.49.0.199:8000
-#EXTINF:-1 group-title="江苏频道",徐州3
-http://duanht.top:4000/rtp/239.49.0.211:8000
-#EXTINF:-1 group-title="江苏频道",邳州综合
-http://duanht.top:4000/rtp/239.49.0.182:8000
-#EXTINF:-1 group-title="江苏频道",睢宁综合
-http://duanht.top:4000/rtp/239.49.0.239:8000
-#EXTINF:-1 group-title="江苏频道",新沂1
-http://duanht.top:4000/rtp/239.49.0.238:8000
-#EXTINF:-1 group-title="江苏频道",沛县综合
-http://duanht.top:4000/rtp/239.49.0.214:8000
-#EXTINF:-1 group-title="江苏频道",苏州5
-http://duanht.top:4000/rtp/239.49.8.116:8000
-#EXTINF:-1 group-title="江苏频道",泰州1
-http://duanht.top:4000/rtp/239.49.0.215:8000
-#EXTINF:-1 group-title="江苏频道",盐城-1
-http://duanht.top:4000/rtp/239.49.8.30:8000
-#EXTINF:-1 group-title="江苏频道",南通1
-http://duanht.top:4000/rtp/239.49.0.223:8000
-#EXTINF:-1 group-title="江苏频道",南通2
-http://duanht.top:4000/rtp/239.49.0.224:8000
-#EXTINF:-1 group-title="江苏频道",南通3
-http://duanht.top:4000/rtp/239.49.0.197:8000
-#EXTINF:-1 group-title="江苏频道",淮安综合
-http://duanht.top:4000/rtp/239.49.0.204:8000
-#EXTINF:-1 group-title="江苏频道",淮安公共
-http://duanht.top:4000/rtp/239.49.0.181:8000
-#EXTINF:-1 group-title="江苏频道",淮安影视娱乐
-http://duanht.top:4000/rtp/239.49.0.192:8000
-#EXTINF:-1 group-title="江苏频道",泗洪综合
-http://duanht.top:4000/rtp/239.49.0.195:8000
-#EXTINF:-1 group-title="江苏频道",东海综合
-http://duanht.top:4000/rtp/239.49.0.121:8000
-#EXTINF:-1 group-title="江苏频道",赣榆综合
-http://duanht.top:4000/rtp/239.49.0.241:8000
-#EXTINF:-1 group-title="江苏频道",常州综合
-http://duanht.top:4000/rtp/239.49.0.221:9594
-#EXTINF:-1 group-title="江苏频道",常州都市
-http://duanht.top:4000/rtp/239.49.0.220:9590
-#EXTINF:-1 group-title="江苏频道",常州生活
-http://duanht.top:4000/rtp/239.49.0.219:9586
-#EXTINF:-1 group-title="江苏频道",常州公共
-http://duanht.top:4000/rtp/239.49.0.218:9582
-#EXTINF:-1 group-title="江苏频道",镇江教育民生
-http://duanht.top:4000/rtp/239.49.1.73:8000
-#EXTINF:-1 group-title="其他频道",睛彩竞技
-http://duanht.top:4000/rtp/239.49.8.39:8000
-#EXTINF:-1 group-title="其他频道",睛彩篮球
-http://duanht.top:4000/rtp/239.49.8.42:8000
-#EXTINF:-1 group-title="其他频道",睛彩青少
-http://duanht.top:4000/rtp/239.49.8.46:8000
-#EXTINF:-1 group-title="其他频道",睛彩广场舞
-http://duanht.top:4000/rtp/239.49.8.64:8000
-#EXTINF:-1 group-title="其他频道",CETV-1
-http://duanht.top:4000/rtp/239.49.8.115:8000
-#EXTINF:-1 group-title="其他频道",CETV-4
-http://duanht.top:4000/rtp/239.49.0.125:8000
-#EXTINF:-1 group-title="其他频道",欢笑剧场4K
-http://duanht.top:4000/rtp/239.49.8.106:8000
-#EXTINF:-1 group-title="其他频道",游戏风云
-http://duanht.top:4000/rtp/239.49.8.41:8012
-#EXTINF:-1 group-title="其他频道",卡酷少儿
-http://duanht.top:4000/rtp/239.49.0.148:8000
-#EXTINF:-1 group-title="其他频道",金鹰卡通
-http://duanht.top:4000/rtp/239.49.8.33:8000
-#EXTINF:-1 group-title="其他频道",金鹰纪实
-http://duanht.top:4000/rtp/239.49.8.79:8000
-#EXTINF:-1 group-title="其他频道",快乐垂钓
-http://duanht.top:4000/rtp/239.49.0.114:8000
-#EXTINF:-1 group-title="其他频道",茶频道
-http://duanht.top:4000/rtp/239.49.0.146:8000
-#EXTINF:-1 group-title="其他频道",山东教育卫视
-http://duanht.top:4000/rtp/239.49.0.252:8000
-#EXTINF:-1 group-title="其他频道",梨园频道
-http://duanht.top:4000/rtp/239.49.8.193:8000
-#EXTINF:-1 group-title="其他频道",武术世界
-http://duanht.top:4000/rtp/239.49.0.205:8000
-#EXTINF:-1 group-title="其他频道",文物宝库
-http://duanht.top:4000/rtp/239.49.0.209:8000
-#EXTINF:-1 group-title="其他频道",都市剧场
-http://duanht.top:4000/rtp/239.49.0.99:8000
-#EXTINF:-1 group-title="其他频道",动漫秀场
-http://duanht.top:4000/rtp/239.49.8.43:8028
-#EXTINF:-1 group-title="其他频道",乐游
-http://duanht.top:4000/rtp/239.49.8.44:8036
-#EXTINF:-1 group-title="其他频道",生活时尚
-http://duanht.top:4000/rtp/239.49.0.97:8000
-#EXTINF:-1 group-title="其他频道",法治天地
-http://duanht.top:4000/rtp/239.49.0.96:8000
-#EXTINF:-1 group-title="其他频道",财富天下
-http://duanht.top:4000/rtp/239.49.0.166:9322
-#EXTINF:-1 group-title="其他频道",东方财经
-http://duanht.top:4000/rtp/239.49.0.95:8000
-#EXTINF:-1 group-title="其他频道",四海钓鱼
-http://duanht.top:4000/rtp/239.49.1.80:8000
-#EXTINF:-1 group-title="其他频道",天元围棋
-http://duanht.top:4000/rtp/239.49.1.79:8000
-#EXTINF:-1 group-title="其他频道",好享购物
-http://duanht.top:4000/rtp/239.49.8.121:8000
-#EXTINF:-1 group-title="其他频道",聚鲨环球精选
-http://duanht.top:4000/rtp/239.49.8.123:8000
+http://ikuai-v4.17271201.xyz:4000/rtp/239.49.8.123:8000
 
 #EXTINF:-1 group-title="央视频道",CCTV-1
 http://xuekuan.site:8088/rtp/239.49.8.19:9614
@@ -3210,497 +3704,3 @@ http://www.lsk0131.cn:4022/rtp/239.49.1.79:8000
 http://www.lsk0131.cn:4022/rtp/239.49.8.121:8000
 #EXTINF:-1 group-title="其他频道",聚鲨环球精选
 http://www.lsk0131.cn:4022/rtp/239.49.8.123:8000
-
-#EXTINF:-1 group-title="央视频道",CCTV-1
-http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
-#EXTINF:-1 group-title="央视频道",CCTV-2
-http://www.huijie5421.cn:8800/rtp/239.49.8.50:9802
-#EXTINF:-1 group-title="央视频道",CCTV-3
-http://www.huijie5421.cn:8800/rtp/239.49.8.74:8000
-#EXTINF:-1 group-title="央视频道",CCTV-4
-http://www.huijie5421.cn:8800/rtp/239.49.8.51:9806
-#EXTINF:-1 group-title="央视频道",CCTV-5
-http://www.huijie5421.cn:8800/rtp/239.49.8.75:8000
-#EXTINF:-1 group-title="央视频道",CCTV-5+
-http://www.huijie5421.cn:8800/rtp/239.49.8.18:9610
-#EXTINF:-1 group-title="央视频道",CCTV-6
-http://www.huijie5421.cn:8800/rtp/239.49.8.76:8000
-#EXTINF:-1 group-title="央视频道",CCTV-7
-http://www.huijie5421.cn:8800/rtp/239.49.0.126:8000
-#EXTINF:-1 group-title="央视频道",CCTV-8
-http://www.huijie5421.cn:8800/rtp/239.49.8.77:8000
-#EXTINF:-1 group-title="央视频道",CCTV-9
-http://www.huijie5421.cn:8800/rtp/239.49.8.53:9814
-#EXTINF:-1 group-title="央视频道",CCTV-10
-http://www.huijie5421.cn:8800/rtp/239.49.8.54:9818
-#EXTINF:-1 group-title="央视频道",CCTV-11
-http://www.huijie5421.cn:8800/rtp/239.49.0.127:8000
-#EXTINF:-1 group-title="央视频道",CCTV-12
-http://www.huijie5421.cn:8800/rtp/239.49.8.55:9822
-#EXTINF:-1 group-title="央视频道",CCTV-13
-http://www.huijie5421.cn:8800/rtp/239.49.8.109:8000
-#EXTINF:-1 group-title="央视频道",CCTV-14
-http://www.huijie5421.cn:8800/rtp/239.49.8.56:9826
-#EXTINF:-1 group-title="央视频道",CCTV-15
-http://www.huijie5421.cn:8800/rtp/239.49.0.128:8000
-#EXTINF:-1 group-title="央视频道",CCTV-16
-http://www.huijie5421.cn:8800/rtp/239.49.0.109:8000
-#EXTINF:-1 group-title="央视频道",CCTV-17
-http://www.huijie5421.cn:8800/rtp/239.49.8.52:9810
-#EXTINF:-1 group-title="央视频道",CCTV-4K
-http://www.huijie5421.cn:8800/rtp/239.49.0.82:8000
-#EXTINF:-1 group-title="央视频道",CGTN俄语
-http://www.huijie5421.cn:8800/rtp/239.49.0.111:8000
-#EXTINF:-1 group-title="央视频道",CGTN法语
-http://www.huijie5421.cn:8800/rtp/239.49.1.31:8000
-#EXTINF:-1 group-title="央视频道",中国天气
-http://www.huijie5421.cn:8800/rtp/239.49.0.94:8000
-#EXTINF:-1 group-title="卫视频道",江苏卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.62:8000
-#EXTINF:-1 group-title="卫视频道",北京卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.0.253:8000
-#EXTINF:-1 group-title="卫视频道",东方卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.69:8000
-#EXTINF:-1 group-title="卫视频道",浙江卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.63:8000
-#EXTINF:-1 group-title="卫视频道",山东卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.71:8000
-#EXTINF:-1 group-title="卫视频道",广东卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.26:8000
-#EXTINF:-1 group-title="卫视频道",深圳卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.28:8000
-#EXTINF:-1 group-title="卫视频道",四川卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.65:8000
-#EXTINF:-1 group-title="卫视频道",湖南卫视 4K
-http://www.huijie5421.cn:8800/rtp/239.49.1.67:8000
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.35:8620
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.114:8000
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.29:8000
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.80:8000
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.8:9632
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.10:8000
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.111:8000
-#EXTINF:-1 group-title="卫视频道",云南卫视
-http://www.huijie5421.cn:8800/rtp/239.49.0.177:8000
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.49:8000
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.57:9830
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.112:8000
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.48:8000
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.113:8000
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.14:9426
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.83:8000
-#EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://www.huijie5421.cn:8800/rtp/239.49.1.60:8000
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://www.huijie5421.cn:8800/rtp/239.49.0.172:8000
-#EXTINF:-1 group-title="卫视频道",新疆卫视
-http://www.huijie5421.cn:8800/rtp/239.49.1.57:8000
-#EXTINF:-1 group-title="卫视频道",兵团卫视
-http://www.huijie5421.cn:8800/rtp/239.49.1.58:8000
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://www.huijie5421.cn:8800/rtp/239.49.1.75:8000
-#EXTINF:-1 group-title="卫视频道",陕西卫视
-http://www.huijie5421.cn:8800/rtp/239.49.1.74:8000
-#EXTINF:-1 group-title="卫视频道",西藏卫视
-http://www.huijie5421.cn:8800/rtp/239.49.1.56:8000
-#EXTINF:-1 group-title="卫视频道",山西卫视
-http://www.huijie5421.cn:8800/rtp/239.49.0.67:8528
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://www.huijie5421.cn:8800/rtp/239.49.0.69:8544
-#EXTINF:-1 group-title="卫视频道",三沙卫视
-http://www.huijie5421.cn:8800/rtp/239.49.0.167:8000
-#EXTINF:-1 group-title="江苏频道",江苏卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.16:9602
-#EXTINF:-1 group-title="江苏频道",江苏城市
-http://www.huijie5421.cn:8800/rtp/239.49.8.107:8000
-#EXTINF:-1 group-title="江苏频道",江苏综艺
-http://www.huijie5421.cn:8800/rtp/239.49.8.108:8000
-#EXTINF:-1 group-title="江苏频道",江苏体育休闲
-http://www.huijie5421.cn:8800/rtp/239.49.8.117:8000
-#EXTINF:-1 group-title="江苏频道",江苏影视
-http://www.huijie5421.cn:8800/rtp/239.49.8.118:8000
-#EXTINF:-1 group-title="江苏频道",江苏优漫卡通
-http://www.huijie5421.cn:8800/rtp/239.49.8.119:8000
-#EXTINF:-1 group-title="江苏频道",江苏新闻
-http://www.huijie5421.cn:8800/rtp/239.49.8.120:8000
-#EXTINF:-1 group-title="江苏频道",江苏教育
-http://www.huijie5421.cn:8800/rtp/239.49.8.122:8000
-#EXTINF:-1 group-title="江苏频道",江苏国际
-http://www.huijie5421.cn:8800/rtp/239.49.1.81:8000
-#EXTINF:-1 group-title="江苏频道",南京新闻综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.25:8192
-#EXTINF:-1 group-title="江苏频道",南京十八
-http://www.huijie5421.cn:8800/rtp/239.49.0.26:8200
-#EXTINF:-1 group-title="江苏频道",南京影视
-http://www.huijie5421.cn:8800/rtp/239.49.0.24:8000
-#EXTINF:-1 group-title="江苏频道",南京文旅记录
-http://www.huijie5421.cn:8800/rtp/239.49.0.38:8000
-#EXTINF:-1 group-title="江苏频道",南京少儿
-http://www.huijie5421.cn:8800/rtp/239.49.0.45:8000
-#EXTINF:-1 group-title="江苏频道",高淳新闻
-http://www.huijie5421.cn:8800/rtp/239.49.0.74:8000
-#EXTINF:-1 group-title="江苏频道",徐州1
-http://www.huijie5421.cn:8800/rtp/239.49.0.203:8000
-#EXTINF:-1 group-title="江苏频道",徐州2
-http://www.huijie5421.cn:8800/rtp/239.49.0.199:8000
-#EXTINF:-1 group-title="江苏频道",徐州3
-http://www.huijie5421.cn:8800/rtp/239.49.0.211:8000
-#EXTINF:-1 group-title="江苏频道",邳州综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.182:8000
-#EXTINF:-1 group-title="江苏频道",睢宁综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.239:8000
-#EXTINF:-1 group-title="江苏频道",新沂1
-http://www.huijie5421.cn:8800/rtp/239.49.0.238:8000
-#EXTINF:-1 group-title="江苏频道",沛县综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.214:8000
-#EXTINF:-1 group-title="江苏频道",苏州5
-http://www.huijie5421.cn:8800/rtp/239.49.8.116:8000
-#EXTINF:-1 group-title="江苏频道",泰州1
-http://www.huijie5421.cn:8800/rtp/239.49.0.215:8000
-#EXTINF:-1 group-title="江苏频道",盐城-1
-http://www.huijie5421.cn:8800/rtp/239.49.8.30:8000
-#EXTINF:-1 group-title="江苏频道",南通1
-http://www.huijie5421.cn:8800/rtp/239.49.0.223:8000
-#EXTINF:-1 group-title="江苏频道",南通2
-http://www.huijie5421.cn:8800/rtp/239.49.0.224:8000
-#EXTINF:-1 group-title="江苏频道",南通3
-http://www.huijie5421.cn:8800/rtp/239.49.0.197:8000
-#EXTINF:-1 group-title="江苏频道",淮安综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.204:8000
-#EXTINF:-1 group-title="江苏频道",淮安公共
-http://www.huijie5421.cn:8800/rtp/239.49.0.181:8000
-#EXTINF:-1 group-title="江苏频道",淮安影视娱乐
-http://www.huijie5421.cn:8800/rtp/239.49.0.192:8000
-#EXTINF:-1 group-title="江苏频道",泗洪综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.195:8000
-#EXTINF:-1 group-title="江苏频道",东海综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.121:8000
-#EXTINF:-1 group-title="江苏频道",赣榆综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.241:8000
-#EXTINF:-1 group-title="江苏频道",常州综合
-http://www.huijie5421.cn:8800/rtp/239.49.0.221:9594
-#EXTINF:-1 group-title="江苏频道",常州都市
-http://www.huijie5421.cn:8800/rtp/239.49.0.220:9590
-#EXTINF:-1 group-title="江苏频道",常州生活
-http://www.huijie5421.cn:8800/rtp/239.49.0.219:9586
-#EXTINF:-1 group-title="江苏频道",常州公共
-http://www.huijie5421.cn:8800/rtp/239.49.0.218:9582
-#EXTINF:-1 group-title="江苏频道",镇江教育民生
-http://www.huijie5421.cn:8800/rtp/239.49.1.73:8000
-#EXTINF:-1 group-title="其他频道",睛彩竞技
-http://www.huijie5421.cn:8800/rtp/239.49.8.39:8000
-#EXTINF:-1 group-title="其他频道",睛彩篮球
-http://www.huijie5421.cn:8800/rtp/239.49.8.42:8000
-#EXTINF:-1 group-title="其他频道",睛彩青少
-http://www.huijie5421.cn:8800/rtp/239.49.8.46:8000
-#EXTINF:-1 group-title="其他频道",睛彩广场舞
-http://www.huijie5421.cn:8800/rtp/239.49.8.64:8000
-#EXTINF:-1 group-title="其他频道",CETV-1
-http://www.huijie5421.cn:8800/rtp/239.49.8.115:8000
-#EXTINF:-1 group-title="其他频道",CETV-4
-http://www.huijie5421.cn:8800/rtp/239.49.0.125:8000
-#EXTINF:-1 group-title="其他频道",欢笑剧场4K
-http://www.huijie5421.cn:8800/rtp/239.49.8.106:8000
-#EXTINF:-1 group-title="其他频道",游戏风云
-http://www.huijie5421.cn:8800/rtp/239.49.8.41:8012
-#EXTINF:-1 group-title="其他频道",卡酷少儿
-http://www.huijie5421.cn:8800/rtp/239.49.0.148:8000
-#EXTINF:-1 group-title="其他频道",金鹰卡通
-http://www.huijie5421.cn:8800/rtp/239.49.8.33:8000
-#EXTINF:-1 group-title="其他频道",金鹰纪实
-http://www.huijie5421.cn:8800/rtp/239.49.8.79:8000
-#EXTINF:-1 group-title="其他频道",快乐垂钓
-http://www.huijie5421.cn:8800/rtp/239.49.0.114:8000
-#EXTINF:-1 group-title="其他频道",茶频道
-http://www.huijie5421.cn:8800/rtp/239.49.0.146:8000
-#EXTINF:-1 group-title="其他频道",山东教育卫视
-http://www.huijie5421.cn:8800/rtp/239.49.0.252:8000
-#EXTINF:-1 group-title="其他频道",梨园频道
-http://www.huijie5421.cn:8800/rtp/239.49.8.193:8000
-#EXTINF:-1 group-title="其他频道",武术世界
-http://www.huijie5421.cn:8800/rtp/239.49.0.205:8000
-#EXTINF:-1 group-title="其他频道",文物宝库
-http://www.huijie5421.cn:8800/rtp/239.49.0.209:8000
-#EXTINF:-1 group-title="其他频道",都市剧场
-http://www.huijie5421.cn:8800/rtp/239.49.0.99:8000
-#EXTINF:-1 group-title="其他频道",动漫秀场
-http://www.huijie5421.cn:8800/rtp/239.49.8.43:8028
-#EXTINF:-1 group-title="其他频道",乐游
-http://www.huijie5421.cn:8800/rtp/239.49.8.44:8036
-#EXTINF:-1 group-title="其他频道",生活时尚
-http://www.huijie5421.cn:8800/rtp/239.49.0.97:8000
-#EXTINF:-1 group-title="其他频道",法治天地
-http://www.huijie5421.cn:8800/rtp/239.49.0.96:8000
-#EXTINF:-1 group-title="其他频道",财富天下
-http://www.huijie5421.cn:8800/rtp/239.49.0.166:9322
-#EXTINF:-1 group-title="其他频道",东方财经
-http://www.huijie5421.cn:8800/rtp/239.49.0.95:8000
-#EXTINF:-1 group-title="其他频道",四海钓鱼
-http://www.huijie5421.cn:8800/rtp/239.49.1.80:8000
-#EXTINF:-1 group-title="其他频道",天元围棋
-http://www.huijie5421.cn:8800/rtp/239.49.1.79:8000
-#EXTINF:-1 group-title="其他频道",好享购物
-http://www.huijie5421.cn:8800/rtp/239.49.8.121:8000
-#EXTINF:-1 group-title="其他频道",聚鲨环球精选
-http://www.huijie5421.cn:8800/rtp/239.49.8.123:8000
-
-#EXTINF:-1 group-title="央视频道",CCTV-1
-http://980413.xyz:6000/rtp/239.49.8.19:9614
-#EXTINF:-1 group-title="央视频道",CCTV-2
-http://980413.xyz:6000/rtp/239.49.8.50:9802
-#EXTINF:-1 group-title="央视频道",CCTV-3
-http://980413.xyz:6000/rtp/239.49.8.74:8000
-#EXTINF:-1 group-title="央视频道",CCTV-4
-http://980413.xyz:6000/rtp/239.49.8.51:9806
-#EXTINF:-1 group-title="央视频道",CCTV-5
-http://980413.xyz:6000/rtp/239.49.8.75:8000
-#EXTINF:-1 group-title="央视频道",CCTV-5+
-http://980413.xyz:6000/rtp/239.49.8.18:9610
-#EXTINF:-1 group-title="央视频道",CCTV-6
-http://980413.xyz:6000/rtp/239.49.8.76:8000
-#EXTINF:-1 group-title="央视频道",CCTV-7
-http://980413.xyz:6000/rtp/239.49.0.126:8000
-#EXTINF:-1 group-title="央视频道",CCTV-8
-http://980413.xyz:6000/rtp/239.49.8.77:8000
-#EXTINF:-1 group-title="央视频道",CCTV-9
-http://980413.xyz:6000/rtp/239.49.8.53:9814
-#EXTINF:-1 group-title="央视频道",CCTV-10
-http://980413.xyz:6000/rtp/239.49.8.54:9818
-#EXTINF:-1 group-title="央视频道",CCTV-11
-http://980413.xyz:6000/rtp/239.49.0.127:8000
-#EXTINF:-1 group-title="央视频道",CCTV-12
-http://980413.xyz:6000/rtp/239.49.8.55:9822
-#EXTINF:-1 group-title="央视频道",CCTV-13
-http://980413.xyz:6000/rtp/239.49.8.109:8000
-#EXTINF:-1 group-title="央视频道",CCTV-14
-http://980413.xyz:6000/rtp/239.49.8.56:9826
-#EXTINF:-1 group-title="央视频道",CCTV-15
-http://980413.xyz:6000/rtp/239.49.0.128:8000
-#EXTINF:-1 group-title="央视频道",CCTV-16
-http://980413.xyz:6000/rtp/239.49.0.109:8000
-#EXTINF:-1 group-title="央视频道",CCTV-17
-http://980413.xyz:6000/rtp/239.49.8.52:9810
-#EXTINF:-1 group-title="央视频道",CCTV-4K
-http://980413.xyz:6000/rtp/239.49.0.82:8000
-#EXTINF:-1 group-title="央视频道",CGTN俄语
-http://980413.xyz:6000/rtp/239.49.0.111:8000
-#EXTINF:-1 group-title="央视频道",CGTN法语
-http://980413.xyz:6000/rtp/239.49.1.31:8000
-#EXTINF:-1 group-title="央视频道",中国天气
-http://980413.xyz:6000/rtp/239.49.0.94:8000
-#EXTINF:-1 group-title="卫视频道",江苏卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.62:8000
-#EXTINF:-1 group-title="卫视频道",北京卫视 4K
-http://980413.xyz:6000/rtp/239.49.0.253:8000
-#EXTINF:-1 group-title="卫视频道",东方卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.69:8000
-#EXTINF:-1 group-title="卫视频道",浙江卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.63:8000
-#EXTINF:-1 group-title="卫视频道",山东卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.71:8000
-#EXTINF:-1 group-title="卫视频道",广东卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.26:8000
-#EXTINF:-1 group-title="卫视频道",深圳卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.28:8000
-#EXTINF:-1 group-title="卫视频道",四川卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.65:8000
-#EXTINF:-1 group-title="卫视频道",湖南卫视 4K
-http://980413.xyz:6000/rtp/239.49.1.67:8000
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://980413.xyz:6000/rtp/239.49.8.35:8620
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://980413.xyz:6000/rtp/239.49.8.114:8000
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://980413.xyz:6000/rtp/239.49.8.29:8000
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://980413.xyz:6000/rtp/239.49.8.80:8000
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://980413.xyz:6000/rtp/239.49.8.8:9632
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://980413.xyz:6000/rtp/239.49.8.10:8000
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://980413.xyz:6000/rtp/239.49.8.111:8000
-#EXTINF:-1 group-title="卫视频道",云南卫视
-http://980413.xyz:6000/rtp/239.49.0.177:8000
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://980413.xyz:6000/rtp/239.49.8.49:8000
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://980413.xyz:6000/rtp/239.49.8.57:9830
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://980413.xyz:6000/rtp/239.49.8.112:8000
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://980413.xyz:6000/rtp/239.49.8.48:8000
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://980413.xyz:6000/rtp/239.49.8.113:8000
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://980413.xyz:6000/rtp/239.49.8.14:9426
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://980413.xyz:6000/rtp/239.49.8.83:8000
-#EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://980413.xyz:6000/rtp/239.49.1.60:8000
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://980413.xyz:6000/rtp/239.49.0.172:8000
-#EXTINF:-1 group-title="卫视频道",新疆卫视
-http://980413.xyz:6000/rtp/239.49.1.57:8000
-#EXTINF:-1 group-title="卫视频道",兵团卫视
-http://980413.xyz:6000/rtp/239.49.1.58:8000
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://980413.xyz:6000/rtp/239.49.1.75:8000
-#EXTINF:-1 group-title="卫视频道",陕西卫视
-http://980413.xyz:6000/rtp/239.49.1.74:8000
-#EXTINF:-1 group-title="卫视频道",西藏卫视
-http://980413.xyz:6000/rtp/239.49.1.56:8000
-#EXTINF:-1 group-title="卫视频道",山西卫视
-http://980413.xyz:6000/rtp/239.49.0.67:8528
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://980413.xyz:6000/rtp/239.49.0.69:8544
-#EXTINF:-1 group-title="卫视频道",三沙卫视
-http://980413.xyz:6000/rtp/239.49.0.167:8000
-#EXTINF:-1 group-title="江苏频道",江苏卫视
-http://980413.xyz:6000/rtp/239.49.8.16:9602
-#EXTINF:-1 group-title="江苏频道",江苏城市
-http://980413.xyz:6000/rtp/239.49.8.107:8000
-#EXTINF:-1 group-title="江苏频道",江苏综艺
-http://980413.xyz:6000/rtp/239.49.8.108:8000
-#EXTINF:-1 group-title="江苏频道",江苏体育休闲
-http://980413.xyz:6000/rtp/239.49.8.117:8000
-#EXTINF:-1 group-title="江苏频道",江苏影视
-http://980413.xyz:6000/rtp/239.49.8.118:8000
-#EXTINF:-1 group-title="江苏频道",江苏优漫卡通
-http://980413.xyz:6000/rtp/239.49.8.119:8000
-#EXTINF:-1 group-title="江苏频道",江苏新闻
-http://980413.xyz:6000/rtp/239.49.8.120:8000
-#EXTINF:-1 group-title="江苏频道",江苏教育
-http://980413.xyz:6000/rtp/239.49.8.122:8000
-#EXTINF:-1 group-title="江苏频道",江苏国际
-http://980413.xyz:6000/rtp/239.49.1.81:8000
-#EXTINF:-1 group-title="江苏频道",南京新闻综合
-http://980413.xyz:6000/rtp/239.49.0.25:8192
-#EXTINF:-1 group-title="江苏频道",南京十八
-http://980413.xyz:6000/rtp/239.49.0.26:8200
-#EXTINF:-1 group-title="江苏频道",南京影视
-http://980413.xyz:6000/rtp/239.49.0.24:8000
-#EXTINF:-1 group-title="江苏频道",南京文旅记录
-http://980413.xyz:6000/rtp/239.49.0.38:8000
-#EXTINF:-1 group-title="江苏频道",南京少儿
-http://980413.xyz:6000/rtp/239.49.0.45:8000
-#EXTINF:-1 group-title="江苏频道",高淳新闻
-http://980413.xyz:6000/rtp/239.49.0.74:8000
-#EXTINF:-1 group-title="江苏频道",徐州1
-http://980413.xyz:6000/rtp/239.49.0.203:8000
-#EXTINF:-1 group-title="江苏频道",徐州2
-http://980413.xyz:6000/rtp/239.49.0.199:8000
-#EXTINF:-1 group-title="江苏频道",徐州3
-http://980413.xyz:6000/rtp/239.49.0.211:8000
-#EXTINF:-1 group-title="江苏频道",邳州综合
-http://980413.xyz:6000/rtp/239.49.0.182:8000
-#EXTINF:-1 group-title="江苏频道",睢宁综合
-http://980413.xyz:6000/rtp/239.49.0.239:8000
-#EXTINF:-1 group-title="江苏频道",新沂1
-http://980413.xyz:6000/rtp/239.49.0.238:8000
-#EXTINF:-1 group-title="江苏频道",沛县综合
-http://980413.xyz:6000/rtp/239.49.0.214:8000
-#EXTINF:-1 group-title="江苏频道",苏州5
-http://980413.xyz:6000/rtp/239.49.8.116:8000
-#EXTINF:-1 group-title="江苏频道",泰州1
-http://980413.xyz:6000/rtp/239.49.0.215:8000
-#EXTINF:-1 group-title="江苏频道",盐城-1
-http://980413.xyz:6000/rtp/239.49.8.30:8000
-#EXTINF:-1 group-title="江苏频道",南通1
-http://980413.xyz:6000/rtp/239.49.0.223:8000
-#EXTINF:-1 group-title="江苏频道",南通2
-http://980413.xyz:6000/rtp/239.49.0.224:8000
-#EXTINF:-1 group-title="江苏频道",南通3
-http://980413.xyz:6000/rtp/239.49.0.197:8000
-#EXTINF:-1 group-title="江苏频道",淮安综合
-http://980413.xyz:6000/rtp/239.49.0.204:8000
-#EXTINF:-1 group-title="江苏频道",淮安公共
-http://980413.xyz:6000/rtp/239.49.0.181:8000
-#EXTINF:-1 group-title="江苏频道",淮安影视娱乐
-http://980413.xyz:6000/rtp/239.49.0.192:8000
-#EXTINF:-1 group-title="江苏频道",泗洪综合
-http://980413.xyz:6000/rtp/239.49.0.195:8000
-#EXTINF:-1 group-title="江苏频道",东海综合
-http://980413.xyz:6000/rtp/239.49.0.121:8000
-#EXTINF:-1 group-title="江苏频道",赣榆综合
-http://980413.xyz:6000/rtp/239.49.0.241:8000
-#EXTINF:-1 group-title="江苏频道",常州综合
-http://980413.xyz:6000/rtp/239.49.0.221:9594
-#EXTINF:-1 group-title="江苏频道",常州都市
-http://980413.xyz:6000/rtp/239.49.0.220:9590
-#EXTINF:-1 group-title="江苏频道",常州生活
-http://980413.xyz:6000/rtp/239.49.0.219:9586
-#EXTINF:-1 group-title="江苏频道",常州公共
-http://980413.xyz:6000/rtp/239.49.0.218:9582
-#EXTINF:-1 group-title="江苏频道",镇江教育民生
-http://980413.xyz:6000/rtp/239.49.1.73:8000
-#EXTINF:-1 group-title="其他频道",睛彩竞技
-http://980413.xyz:6000/rtp/239.49.8.39:8000
-#EXTINF:-1 group-title="其他频道",睛彩篮球
-http://980413.xyz:6000/rtp/239.49.8.42:8000
-#EXTINF:-1 group-title="其他频道",睛彩青少
-http://980413.xyz:6000/rtp/239.49.8.46:8000
-#EXTINF:-1 group-title="其他频道",睛彩广场舞
-http://980413.xyz:6000/rtp/239.49.8.64:8000
-#EXTINF:-1 group-title="其他频道",CETV-1
-http://980413.xyz:6000/rtp/239.49.8.115:8000
-#EXTINF:-1 group-title="其他频道",CETV-4
-http://980413.xyz:6000/rtp/239.49.0.125:8000
-#EXTINF:-1 group-title="其他频道",欢笑剧场4K
-http://980413.xyz:6000/rtp/239.49.8.106:8000
-#EXTINF:-1 group-title="其他频道",游戏风云
-http://980413.xyz:6000/rtp/239.49.8.41:8012
-#EXTINF:-1 group-title="其他频道",卡酷少儿
-http://980413.xyz:6000/rtp/239.49.0.148:8000
-#EXTINF:-1 group-title="其他频道",金鹰卡通
-http://980413.xyz:6000/rtp/239.49.8.33:8000
-#EXTINF:-1 group-title="其他频道",金鹰纪实
-http://980413.xyz:6000/rtp/239.49.8.79:8000
-#EXTINF:-1 group-title="其他频道",快乐垂钓
-http://980413.xyz:6000/rtp/239.49.0.114:8000
-#EXTINF:-1 group-title="其他频道",茶频道
-http://980413.xyz:6000/rtp/239.49.0.146:8000
-#EXTINF:-1 group-title="其他频道",山东教育卫视
-http://980413.xyz:6000/rtp/239.49.0.252:8000
-#EXTINF:-1 group-title="其他频道",梨园频道
-http://980413.xyz:6000/rtp/239.49.8.193:8000
-#EXTINF:-1 group-title="其他频道",武术世界
-http://980413.xyz:6000/rtp/239.49.0.205:8000
-#EXTINF:-1 group-title="其他频道",文物宝库
-http://980413.xyz:6000/rtp/239.49.0.209:8000
-#EXTINF:-1 group-title="其他频道",都市剧场
-http://980413.xyz:6000/rtp/239.49.0.99:8000
-#EXTINF:-1 group-title="其他频道",动漫秀场
-http://980413.xyz:6000/rtp/239.49.8.43:8028
-#EXTINF:-1 group-title="其他频道",乐游
-http://980413.xyz:6000/rtp/239.49.8.44:8036
-#EXTINF:-1 group-title="其他频道",生活时尚
-http://980413.xyz:6000/rtp/239.49.0.97:8000
-#EXTINF:-1 group-title="其他频道",法治天地
-http://980413.xyz:6000/rtp/239.49.0.96:8000
-#EXTINF:-1 group-title="其他频道",财富天下
-http://980413.xyz:6000/rtp/239.49.0.166:9322
-#EXTINF:-1 group-title="其他频道",东方财经
-http://980413.xyz:6000/rtp/239.49.0.95:8000
-#EXTINF:-1 group-title="其他频道",四海钓鱼
-http://980413.xyz:6000/rtp/239.49.1.80:8000
-#EXTINF:-1 group-title="其他频道",天元围棋
-http://980413.xyz:6000/rtp/239.49.1.79:8000
-#EXTINF:-1 group-title="其他频道",好享购物
-http://980413.xyz:6000/rtp/239.49.8.121:8000
-#EXTINF:-1 group-title="其他频道",聚鲨环球精选
-http://980413.xyz:6000/rtp/239.49.8.123:8000
